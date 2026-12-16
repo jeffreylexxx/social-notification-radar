@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-15T13:55:43.281Z",
+  "checkedAt": "2026-12-16T08:33:15.686Z",
   "sourceCount": 167,
-  "changedCount": 95,
-  "failedCount": 14,
+  "changedCount": 87,
+  "failedCount": 12,
   "sources": [
     {
       "title": "微信隐私保护指引",
@@ -16,7 +16,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "2ca641fb3b9ee4596f67fa49364bfaa2270fd0f54da650b68141d7a83e212247",
       "bytes": 63101,
       "changed": false
@@ -33,8 +33,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "42e34306940b2f5419040e5ce42a1e8ec597579813e9caa8657adcf399f1b44f",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "f8db5f3c6600aebf9ed98d0004a9444f12a8155ced849a80b907374343784a09",
       "bytes": 129,
       "changed": true
     },
@@ -50,7 +50,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "34370d4774a26c67aa6b466a2e2ee3397e02ef9a1857dd6dd616d843bede35e5",
       "bytes": 7045918,
       "changed": false
@@ -67,7 +67,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "12e4a4259661d8838c232eebf9889877e44e051e2a3a61083ab4509916c47b1d",
       "bytes": 487618,
       "changed": false
@@ -84,9 +84,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "e1b3820a889b06a7aa23f4cc86406fbafabf85fc47e3a1163f2e58d67d931871",
-      "bytes": 30381,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "6b194ab5c3aa6e4cc89fc76eee8f985546571eee947ba49c67bcb83580d8711e",
+      "bytes": 30341,
       "changed": true
     },
     {
@@ -101,9 +101,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "4b6f60738aaa360d8f54b666e9e6350a38e5088e4fd9cc87dbb6bdb36a0d1ded",
-      "bytes": 143346,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "bd0551aebd5ce1dc4784c85d23adb06f776bc8cd733ef0ecde21f6c3ada1c6f4",
+      "bytes": 145340,
       "changed": true
     },
     {
@@ -118,9 +118,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "a1e025a32a9a3967bcaed2c761eb69d6c2acd5a69639e7e96cdb6282b858df5d",
-      "bytes": 896762,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "6e895005267253c8c003aa8a372774724446c6639c298e1a7d9385759449f019",
+      "bytes": 892217,
       "changed": true
     },
     {
@@ -135,7 +135,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "8610cfc4a6297feca1e53288f7804036d579370201d50ac8989bb0a0e33c5c8f",
       "bytes": 90129,
       "changed": false
@@ -152,10 +152,10 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "7004febb8df22f290dc2e387186ebc9cc5dc9ee8d051d077a075d7efd778c114",
-      "bytes": 29493,
-      "changed": false
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "22cf2861236f7fa81abd87f26cf101635466821c1bd4c0a0a13c5b85af28e3d5",
+      "bytes": 25828,
+      "changed": true
     },
     {
       "title": "美团基本功能隐私政策",
@@ -169,8 +169,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "e9881333151cf2a93d8ee5158609355afece58531bceca4ecb2f4dc35ecbac8e",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "0f3f9f2d86f8a189ba116971493271f7dcdbd8cc4d600f275713fe69fef64979",
       "bytes": 197795,
       "changed": true
     },
@@ -186,8 +186,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "e356d5b1d58515497039290c131e48f1c5a1274080a8237f022f786cb6fc4128",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "40b1b87651dbadc1eef0612b267a304d0d1e8b66380b14d94b6fba9dc2d9d7d2",
       "bytes": 35507,
       "changed": true
     },
@@ -203,10 +203,10 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "93569688650edf142d2888c99385e17c1b344dfeff60aad7e3d0ff9a6d2c76b3",
       "bytes": 104523,
-      "changed": true
+      "changed": false
     },
     {
       "title": "QuestMobile 2025 中国移动互联网年度大报告",
@@ -220,10 +220,10 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "fe8a8341f10a2f7d89c80c0c0e76554c81cc297ebe41326e57a43409592070ca",
       "bytes": 207280,
-      "changed": true
+      "changed": false
     },
     {
       "title": "多闪用户服务协议",
@@ -237,7 +237,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "9fe1c5d04e12c55e9b7c76db3e877dc022ce22978f63b944a830cb70ddf1b764",
       "bytes": 44862,
       "changed": false
@@ -254,9 +254,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "6881df141e268422edcb83ee16758602c58035998e74b033a52b3ece6cb29f88",
-      "bytes": 807354,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "166dc0bebca1eb1a347eebfc318e83a40540862d9917b861e2e391e9ed267ce6",
+      "bytes": 807366,
       "changed": true
     },
     {
@@ -271,7 +271,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "3778c6489a5b96d8ede8da0090a990ebc5b83972fc48cd457b1d745533e6b8d6",
       "bytes": 1145939,
       "changed": false
@@ -288,8 +288,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "e8c6d358489c27be7723f11b311092e9b48d8047c59d1793577b939557633db7",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "b34c031602bfc464408fc2bd8ba6c5744775e6860994bd9d1edd48e8c2e8c328",
       "bytes": 105364,
       "changed": true
     },
@@ -305,8 +305,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "2c9b87eedab8112295ce9baf76bc5d8e378e71d14dab23c9903172a7386ca02b",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "acbf81ee399e2331a5e70cb00da409c420f283f11aa37a41a18ebd3f0ff85c3a",
       "bytes": 129,
       "changed": true
     },
@@ -322,8 +322,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "fee84fa5de0d3308124a7cf0f6069a91a1622d62638b50543573738c55661b88",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "fcfd5db29b1cda6067a8bf167fa9b60e6b403af7e41efca6724267a1e26c7b45",
       "bytes": 446825,
       "changed": true
     },
@@ -339,7 +339,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "96b1861351088b8d731a0aafac287ea6bc23faab7b2d5f3929048ee31ccdbc34",
       "bytes": 2380305,
       "changed": false
@@ -356,7 +356,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "befaab36c5dd4ffed6ea835cde12fb2f3e2e02aee88527c1cf4d2cf649becd0a",
       "bytes": 407168,
       "changed": false
@@ -373,8 +373,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=UTF-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "cbc3c8c63c2575a9a1c80e2ffa28f1c66b1a47c314a8fe133ec90a1fbf91a514",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "fc29fe506ef43d3bb943c22ad621d5d4b0af4876a8ac6bbe43e8bc2f38fe6f71",
       "bytes": 31546,
       "changed": true
     },
@@ -395,9 +395,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "74eb5c8a0af0e86aca69343f22d8202c275c389b4a802a3499a1836a4e1120ea",
-      "bytes": 684979,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "8c8890c47b35db644c5c2ea1489ba1f7128e41a85f538230e6b624e2ac38e997",
+      "bytes": 684976,
       "changed": true
     },
     {
@@ -412,8 +412,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=GBK",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "90af50b4f03c9e571883c6f5d97ae86af52e40d608dc1d615cbb67c7e78ecc99",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "598dc377225e2f9c650f00ce4c9c30cfda89e3b3a78fb047907fc90a5d1656f1",
       "bytes": 29063,
       "changed": true
     },
@@ -429,8 +429,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=GBK",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "dadc09b05878ebe777512caf0e94a0645d4d663de0c64a281d92dd4d91bbae97",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "cf891d9b25d1a307c98dadd688bb23a2a77fd7b97a3d7dd37049eaa53d39729d",
       "bytes": 170538,
       "changed": true
     },
@@ -446,7 +446,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "b572aca1a9dc22f1c977eb644308aa0037c7fa8c99f3a6a79e87b579518c3b26",
       "bytes": 6494,
       "changed": false
@@ -463,9 +463,9 @@
       "status": "http-error",
       "httpStatus": 403,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "73eba46c11cde2be9c929d473b301331c1fcb32ebfd6d51572f244adb5618944",
-      "bytes": 681,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "fdb66aced0f5ea80457172692597a59f46ce7e2f893420be81e412597c5564e5",
+      "bytes": 679,
       "changed": true
     },
     {
@@ -480,9 +480,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "1b33ae017e78c8b83ca7d399c64845afb3797f4f15b0b711bc8841bd46df3980",
-      "bytes": 393669,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "a972e4d53e0aa68e211d11ba19a3f12177ed2a4d1e715cdf1bcfaa26949dae30",
+      "bytes": 393705,
       "changed": true
     },
     {
@@ -497,8 +497,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "006843bdace29a2fe28b6e1f1ce623d70c03748e81c433ff7a1aa71c6d0fb101",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "163c34a13ef218c7e1e0e061a913eb5c389441df615545dc78a6816329326655",
       "bytes": 24484,
       "changed": true
     },
@@ -515,7 +515,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "d8742316d79324d9fedc98f06878f969cbdd2c8cb4a14f5089faba56e255883f",
       "bytes": 2400839,
       "changed": false
@@ -532,8 +532,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "1bcc8617a3c2a68b47b88712f6a1ed19357daf3642c828a60563eff9f112aca7",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "f48cc7b144ee4952c36ee8dd37f3e6c8b15fcfbaec62c2ed750eb3dc1499e856",
       "bytes": 214850,
       "changed": true
     },
@@ -549,9 +549,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "9bb83ddf0778a5105716e2c79784fbff15ff458cd09b09d28f643617152e706b",
-      "bytes": 1114072,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "e939e0b681a9cbcb0663719573f7039ce817f7d9dcf48cd3e5437b3305a413d4",
+      "bytes": 1113989,
       "changed": true
     },
     {
@@ -566,7 +566,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "c1eb3bd21bcdbfdcaac58f43ebe24c32e0721bdc465318a3420a7ec2f9bdecf0",
       "bytes": 1807,
       "changed": false
@@ -588,7 +588,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "9439a21356a3ddee89319440f5076ba3979eca5152a0705b1d1b735abc5b35f5",
       "bytes": 2093181,
       "changed": false
@@ -605,7 +605,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=UTF-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "7734e7889883b92eb20affd319101690b78da28bc71de3d4c6e1c3acd8708364",
       "bytes": 40133,
       "changed": false
@@ -622,7 +622,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=UTF-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "818f9aa16f91998e6988c3ec30b762c6e46ccf0f5e2f08170fd0a4b0cfc00b27",
       "bytes": 38173,
       "changed": false
@@ -639,8 +639,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "06305f08588b2899ebe98105d9b0b6b8684f95fe9bb6be764f36ac0c70f3bee0",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "7b3e0b955ceaa8b184f8adda3b9bae1a412e8ca340b5d030992d0e7e3057083b",
       "bytes": 129,
       "changed": true
     },
@@ -656,7 +656,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "847796c345b487c7ef037118f52c610efa7f73a6ec54a0a0ae04b4bc23c8c6b9",
       "bytes": 3112,
       "changed": false
@@ -673,7 +673,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "bfc9a8ab0fd925f17e3a258c98275ccf8793d862567e883a27fa743dcdac10e1",
       "bytes": 207238,
       "changed": false
@@ -690,10 +690,10 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "29c6cd8abbbe6b12aead76ac9f8bde9157079450a9700034319080d52cf579c0",
       "bytes": 33548,
-      "changed": true
+      "changed": false
     },
     {
       "title": "小宇宙 App Store 页面",
@@ -707,9 +707,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "dcb13a069ebe4a413eaa8279fa5279de2d6cee1a41cf83e058262d7aae048f58",
-      "bytes": 532705,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "9b7057eb6176eabf511392339e811c258cf6015c677c31320e40bd087571dc6b",
+      "bytes": 532707,
       "changed": true
     },
     {
@@ -724,7 +724,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "0a0290373a65928349340c5612485ab6dc5f99895a3b559329a11c6e916463ff",
       "bytes": 99347,
       "changed": false
@@ -737,12 +737,14 @@
       "apps": [
         "xiaoyuzhou"
       ],
-      "status": "fetch-error",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "finalUrl": "https://yptimes.shyp.gov.cn/resfile/2025-03-20/05/ypsb-20250320-005.pdf",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "461c5d94254312b006375416b34c992e71f4a3486b9ff5fa4ef9857ff0701873",
       "bytes": 2495938,
-      "changed": false,
-      "error": "fetch failed"
+      "changed": false
     },
     {
       "title": "拼多多隐私政策",
@@ -756,7 +758,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "07619a19a21891e24146dffac413c45fc3122c48c085f49f1ee402f279cafc20",
       "bytes": 1196034,
       "changed": false
@@ -773,8 +775,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "e207c2728174f5401eff00777fa6a871939278c7c1b4cc29f064f96936a3656c",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "efcaed438101854e9e047a2398a4a9e05e26b836af79e0877f3fb2efe50d5e26",
       "bytes": 129,
       "changed": true
     },
@@ -790,7 +792,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "9b56a6acdcb27eb620b5ee1ad870ad67964c70131b6fc31e8bd946b39c1e309e",
       "bytes": 72914,
       "changed": false
@@ -807,7 +809,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "c16eb66a05f2d7543c0ce9f8394f4abf9094f07bfda7e21a462ad2e9c7a7306c",
       "bytes": 3938316,
       "changed": false
@@ -824,7 +826,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "717e884a86c1498ea1f928e33440db07b9d91639630cf0946ac4af2f7f2ef5e9",
       "bytes": 192058,
       "changed": false
@@ -841,7 +843,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "69a7865e4682f58171eccb532fec736a84b6509e40803ba75efa8875896cc833",
       "bytes": 154,
       "changed": false
@@ -858,7 +860,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "919773c44a48814db18d5fe7cd063cc4f009644b7839b995ab8b2553bdf15623",
       "bytes": 73889,
       "changed": false
@@ -875,7 +877,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=off",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "0bc15fe1e95b77fd16500889054a300cf14fc65c22de57a77c1ce6c6a586b773",
       "bytes": 100437,
       "changed": false
@@ -892,7 +894,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=off",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "e2de8cc04788bbce18648412aca42f6d4f22e49de0bb29ea817f58076c95af2d",
       "bytes": 99536,
       "changed": false
@@ -909,8 +911,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=GBK",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "1f5fc4fae75ca8a397ce8aa0430adbe18b2b2834db3fad1f8c38882114c43c4b",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "dc672448ca0a03585e0440250a7d5a172f48008c4fc62fdc3a6a201694e71338",
       "bytes": 68667,
       "changed": true
     },
@@ -927,7 +929,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "39e1cb83372eb2798f1b9b9b93c6c5b6b8cc769fe9f1cc3c66f6e66ab7f41f5d",
       "bytes": 680679,
       "changed": false
@@ -944,7 +946,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "5c789100ab543499b4292efcd5a0a392c7c405b8afcf24c135a0854a521627e4",
       "bytes": 348864,
       "changed": false
@@ -961,7 +963,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=UTF-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "fd812d03d731e114542244adea980eb777473c38e695f8d81a28fc61da7d6f04",
       "bytes": 15478,
       "changed": false
@@ -978,7 +980,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=UTF-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "205757c95cb74f7dfb528987da06231f301d513de81a7142a5f2e32ea6cdc46d",
       "bytes": 4070,
       "changed": false
@@ -995,7 +997,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "9d11a884cbc76e1a02641d6d11b03026fd25908434f5dad653bf86c40de172ec",
       "bytes": 26592,
       "changed": false
@@ -1012,9 +1014,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "5d0b49d2a7f61d5c59da79a146f05d8f4914efcf6edab1b64605d507d8eb27cb",
-      "bytes": 59062,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "5f90df15a012d0d6b436001a9b902b4702fca6d96b0548bb0bb21eb2bdcafc6e",
+      "bytes": 63329,
       "changed": true
     },
     {
@@ -1029,7 +1031,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "9cf4c17b860ef07c4992ffb9bc6c3912c6892202484a41560d2b16139dc7f378",
       "bytes": 23072,
       "changed": false
@@ -1046,7 +1048,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "113ba8c5695accea88a89dfde05ad742226a7bb3ea60eeeb4c18d3b7f97a9e9a",
       "bytes": 526597,
       "changed": false
@@ -1063,8 +1065,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "2974ed591ecef460af749f47621250162d502e5ed43f9ca3c4d73fe68f9c2fe9",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "855db397147fc5f7895e86c1843ecc6f86ae3bb21d4ed3876ef959521fddee2a",
       "bytes": 709703,
       "changed": true
     },
@@ -1080,8 +1082,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "28f4c873ec297d48a7ecad0193802e04542a5d6c0eb7adf330a663c075fbe81a",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "b8dc71ab34c148b8d6628187aceb9bda5cb826846b5adfee4b3f37578e9654ef",
       "bytes": 129,
       "changed": true
     },
@@ -1097,7 +1099,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "8e17ce3b9a6cf911fa53197228dc198568d69bbe62b549a30672b4c7d50d4572",
       "bytes": 3399529,
       "changed": false
@@ -1114,7 +1116,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "e14f016f950e668c83727bd2699a8a7a35e37b05272a95649640d348e353587d",
       "bytes": 85261,
       "changed": false
@@ -1131,8 +1133,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "8be9f4aaedd5f35e67129f1e7ab31344f4523c8e01b4a438f962d1dec8442829",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "7f939cb7d7d077a75ce3c9a80e733e272b77caf206c4bf83c7ee5c255cf516c3",
       "bytes": 129,
       "changed": true
     },
@@ -1148,9 +1150,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "78f08d2031be3227e1d5a30186682d1e629cc40ae529b4b413d6b536db0c28dd",
-      "bytes": 167303,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "dc625c913f3e300c97375511f850122e47d1e2f4954bdf1dba3a5010a9d2a9a0",
+      "bytes": 165820,
       "changed": true
     },
     {
@@ -1165,7 +1167,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "d9d2d56cc74fd4b4ccaf076851292a9dc368f2d50e3254165d6180828612c4a8",
       "bytes": 3650103,
       "changed": false
@@ -1182,8 +1184,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "30835796703a8dfe03271f27192c9883b24a41aa7eb767662185f57ef7f94eec",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "14d17487b954506e53fa3a86919fe06baab94b59c44f607a4d80ad7b189c9734",
       "bytes": 5440,
       "changed": true
     },
@@ -1199,7 +1201,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "9b56a6acdcb27eb620b5ee1ad870ad67964c70131b6fc31e8bd946b39c1e309e",
       "bytes": 72914,
       "changed": false
@@ -1216,7 +1218,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "807f250345396e7ca09dd09b6840048f706eba8cd503dfbda5649cebb2b8ae05",
       "bytes": 80314,
       "changed": false
@@ -1233,7 +1235,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "a23851a3e01c5d982c0cad0217eca852d059f57d6c21e9f280a2a4ad45c6b2fd",
       "bytes": 160105,
       "changed": false
@@ -1251,10 +1253,10 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "97a6f44d396b061e72603d98e18ebdad19bff31b7b934e98743cebcd1c5624c2",
       "bytes": 139747,
-      "changed": true
+      "changed": false
     },
     {
       "title": "钉钉 App Store 页面",
@@ -1268,9 +1270,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "decd8bfaf72d6b9e5234809ab600ffafddadd0fad6709cc90fb56a0aec9ccdd2",
-      "bytes": 788778,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "29ed206cfa2064536905cb56b507a8a38c99d2a354a4ce1352205c10b2581cc4",
+      "bytes": 788754,
       "changed": true
     },
     {
@@ -1282,7 +1284,7 @@
         "dingtalk"
       ],
       "status": "fetch-error",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "aa8badc26bfac93725859a1d1f83858d05418547248e84336300049befdbf630",
       "bytes": 19905,
       "changed": false,
@@ -1300,9 +1302,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "ffbd8d6c04fd5cf223f8f718c3c7536383349528fa3757152f4adc7d4d8c4f2e",
-      "bytes": 648211,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "28ae607eac8f1ab307d00ae67159aef4a0f0c60972dd53bb4b44a69a5af89d39",
+      "bytes": 648231,
       "changed": true
     },
     {
@@ -1317,8 +1319,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "df495ac50c810fbc047936df9840dca8f013afc72739174281f9502f1395b8f6",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "7c9d0e9bd5e5a3c5ca38a340bec66894bd66365afc16c6001e5310b6b4732aad",
       "bytes": 419077,
       "changed": true
     },
@@ -1334,7 +1336,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "90f0896a54652d175b70af7fda07d9356f258b78c631c0cd70863e796816095d",
       "bytes": 161683,
       "changed": false
@@ -1351,8 +1353,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "080d5e03443a742716d750d22b2328f4cf47bfb016e373e55f7e1bb611f37b6b",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "b8f9aa7373ca2c9697fa80f28d9bf50d382b3f3d02b6f7b96d8ed254021c1835",
       "bytes": 733465,
       "changed": true
     },
@@ -1368,8 +1370,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "7113a0bce3b0a8d80312c793a94a7132f185fa4587a5d30cbc2c4415f2245f95",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "2deae5b3724e139ef6bcf6f354da54bf07c81e096b89c07cbeeaed63764bba2d",
       "bytes": 43147,
       "changed": true
     },
@@ -1385,8 +1387,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "e018e28971a6d11e350654921c4ed34bf2f8b186e76a220733fca3aba6104152",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "c2a2547c74d6459fa7c82b64e4258480d2592ff0edcd569c9854628d43a7caeb",
       "bytes": 947100,
       "changed": true
     },
@@ -1402,7 +1404,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "eb7f5d56d91ea63a916c9a2711963f68cbdffcc3b90aed190e759801ed9cb304",
       "bytes": 3232566,
       "changed": false
@@ -1419,8 +1421,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "499fe2b6dc86ada9a52619d79ee7eb025f91e32d9c657e28fb573a7fccdb06c8",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "28222f2c0c7d2bee1c35aeba4ec6bed5be56ebacb6d43e1330a1e92f57c41e4c",
       "bytes": 902160,
       "changed": true
     },
@@ -1436,8 +1438,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "5cfc73c987b2996c66a25c736824486d4b6b708199758a11534b3f8ab863c9d2",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "f2effc1707b0285787b10b0523191b90b9854b3dd96e2bb4726976a289b97cbc",
       "bytes": 25361,
       "changed": true
     },
@@ -1453,8 +1455,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "f6c521199073111eadbf6d792f069babcfad17c9e88781bb4052476f998e70d3",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "dc36198a880ba78b615ad8c2fad66aca93d8ee4fb5cfa8bcde6fd31dff9146bb",
       "bytes": 996795,
       "changed": true
     },
@@ -1467,7 +1469,7 @@
         "baidu"
       ],
       "status": "fetch-error",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": null,
       "bytes": null,
       "changed": false,
@@ -1485,9 +1487,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "c9f02b9e71a0df65b663cd82e8dacab868541ed80ce795a1b1327e05ea5397c5",
-      "bytes": 1052718,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "fb571df08140cd0d6cada7f774c0f74ba3320d07285ac954e8f7f91031928915",
+      "bytes": 1052722,
       "changed": true
     },
     {
@@ -1502,7 +1504,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "5f96402231ece5d4366b465cd9240bb90bdb034ecf77d6cbf62b3db4e01a771a",
       "bytes": 3546130,
       "changed": false
@@ -1519,9 +1521,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "ea45b94f5d72a7d228b9cac32e2b5c046885afa3a2b806fb89c421476f0e0768",
-      "bytes": 747832,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "ef7b8d854f34352eee9ef8e81fe613457e9dd991180e73aac1b6b89ee2d46e34",
+      "bytes": 747826,
       "changed": true
     },
     {
@@ -1536,9 +1538,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "aaa2865332eaa3e8ccef3bef2a4b7b138e46805fe4000de1e57b76458ee2cd1c",
-      "bytes": 868971,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "7144332a87063efc76b7b166dc8a21d1830675db9bfcca3e8dde917e28bab594",
+      "bytes": 869891,
       "changed": true
     },
     {
@@ -1550,12 +1552,12 @@
         "qianwen"
       ],
       "finalUrl": "https://apps.apple.com/cn/app/%E5%8D%83%E9%97%AE-%E9%98%BF%E9%87%8Cai%E5%8A%A9%E6%89%8B/id6466733523",
-      "status": "ok",
-      "httpStatus": 200,
+      "status": "http-error",
+      "httpStatus": 429,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "178009508a9ef2b9ebce0932c0e74549b028b3dc94715d17d5d0f360893bc90b",
-      "bytes": 729031,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "5fa9b70b51436f234264e6ea2ea15e055af59b5349f040f3c5ee12082ebe433a",
+      "bytes": 1146,
       "changed": true
     },
     {
@@ -1570,10 +1572,10 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "c0129787c02b9bba51dbd3544909fbb2479c883e2b9aec8a9cc564eb8a5f0d9d",
       "bytes": 240036,
-      "changed": true
+      "changed": false
     },
     {
       "title": "界面新闻：QuestMobile 生成式 AI App 月度数据",
@@ -1587,7 +1589,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "f590d38c88b4ff75568b30f3cadc3b2eb36927e951bcc7b98e31bdcc3512f7de",
       "bytes": 112510,
       "changed": false
@@ -1604,8 +1606,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "5c7a8372ea668e50c499249dc9ed511bee5ccc9db9be5df077d1e45ef427c626",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "f44ea6fda69ce6a9fe9edc56c9f4878bcf288a7681660648ee0a666ffa4bfe45",
       "bytes": 647077,
       "changed": true
     },
@@ -1621,10 +1623,10 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "1de6b7312d4a85c1897d3ea758bb606ed9b0c2f6726785aa51763e7ca128eb16",
       "bytes": 115886,
-      "changed": true
+      "changed": false
     },
     {
       "title": "元宝 App Store 页面",
@@ -1638,8 +1640,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "80dcb11c79be54d31f5b6900de5f119e758f6e6730745e1040f2cc507bec23c5",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "4c373f8ad243c0436c0998da6e5e7fd743461f32ab99b02cfbba91c05bbfe922",
       "bytes": 870168,
       "changed": true
     },
@@ -1652,7 +1654,7 @@
         "yuanbao"
       ],
       "status": "fetch-error",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "68b057f889194288cca8c88f624d1540b1124b6f95387bd800502b2469c6baeb",
       "bytes": 6366673,
       "changed": false,
@@ -1668,7 +1670,7 @@
         "kimi"
       ],
       "status": "fetch-error",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "421f16d6bc0dc6eaf6e1a4ad340fb8cf1be52342ff9b61364d0238f4a741fece",
       "bytes": 1530011,
       "changed": false,
@@ -1686,8 +1688,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "4d209f0f61d4b5b7018e2ea43e79bcd0e02b18b8362e7c23aa1a8a45f78e5285",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "0a4461fdf0e74d6d19bd4e7627d21793c8366595d5924fdc17328003fd714089",
       "bytes": 629428,
       "changed": true
     },
@@ -1703,7 +1705,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "4d7ba6dedebe1714994e645c965b9d007fadbcb5f6b21b6b75884b06c17ca19d",
       "bytes": 94228,
       "changed": false
@@ -1720,9 +1722,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "9045662dd51b0d23bba4a8f552fc55d4c4a4c2f10f1848dd69891b9cdddd66db",
-      "bytes": 826777,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "580a80a784d8c65b7084e33395ba3a9427167cfdc61e94d1aacfd5585bd8cb21",
+      "bytes": 826963,
       "changed": true
     },
     {
@@ -1737,8 +1739,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "fbfa54d6ac6ea5b658c77893662b5c565601cf7e41d74ce1ed6095a7bdd565dc",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "b614d373a0bda8856d67d1d33da9c8b0644e9b144ef6a9e901872ebe49ef63b7",
       "bytes": 8914,
       "changed": true
     },
@@ -1754,9 +1756,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "919805868980dcb87e071bfffe1ebacccc175d75c567cbc50357ece55b64143a",
-      "bytes": 773239,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "68a37608efbdcce0a81bdf58bc9ae0675333f660c84b8b7f9ac0eef3a5204295",
+      "bytes": 773231,
       "changed": true
     },
     {
@@ -1771,7 +1773,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "ae91c779427eb148cc1dbe86b1b3a9c35980242edd4bcc7d6f80e73b345ecf10",
       "bytes": 70544,
       "changed": false
@@ -1788,9 +1790,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "c74969049c283312670ac29f73c77e174e6217ef9e0f814d95b854845c8fd1e5",
-      "bytes": 997972,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "3925bf21d4fe1704fc8a900c7a46c9729206e535ff19598d933a5af93a11e9e7",
+      "bytes": 997976,
       "changed": true
     },
     {
@@ -1805,7 +1807,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "6e815116b0df5e27951caa7ab157ef3293538e7930cc74faff7cdb752cea4f1f",
       "bytes": 2385338,
       "changed": false
@@ -1822,9 +1824,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "11aa31a04a84fc825726b19be10e466dd041d3deb68a2f3520912b4c2da46a47",
-      "bytes": 906036,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "b6c1722e824d0b848a78b2769e450211746a068df58dd123253efcde89c69aaf",
+      "bytes": 906038,
       "changed": true
     },
     {
@@ -1839,10 +1841,10 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "583dd8c1643ba205435ed7c44c0f32fffd35f17681d3993bb93c929224625fab",
       "bytes": 175316,
-      "changed": true
+      "changed": false
     },
     {
       "title": "交银国际互联网行业报告（引述 QuestMobile）",
@@ -1856,7 +1858,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "5fcecbb5c66a5ed47c61b264cb4734ffebc062772bf58d3f9717ddca3f37e545",
       "bytes": 819604,
       "changed": false
@@ -1873,9 +1875,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "bd4ade79e726019b2e83908a899feff74eed6e92096cc799a06a0ce69829a86e",
-      "bytes": 946416,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "61ce53d4f10cc82a21b249b303cc60a9009a7e71f522184be6e9aab7739aafee",
+      "bytes": 946420,
       "changed": true
     },
     {
@@ -1890,7 +1892,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "8b4dd1f079d72fbc5d4b92939846f674ecbf32ab9cb2b69e5bfe14e50dcee502",
       "bytes": 3081217,
       "changed": false
@@ -1907,9 +1909,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "0d308c93fa1a799a3f4dd2e76807882e37020cc37c7ea52df17eccfdc92fcc6f",
-      "bytes": 894969,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "cf85a12d8594792f7951145bae7654090bb579188de24dbff89640609f1c8727",
+      "bytes": 894346,
       "changed": true
     },
     {
@@ -1924,9 +1926,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "57bf4a8ff0eda6f8430bf668192be964d07da5623cfae24c6f000bc26afce5b7",
-      "bytes": 1682272,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "e93f45a7abae62d14545c1bfb3e70ff63744c6001c8e936d176f66f4f3f67335",
+      "bytes": 1684130,
       "changed": true
     },
     {
@@ -1941,8 +1943,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "e452bca3fced284cd09a3840e5976695b398fd2269567f9dca133d9d36947406",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "f8a018acf6abc1811551640a7648e85fa4ae7eb6794bcb5b2486818e1ad5eab7",
       "bytes": 881084,
       "changed": true
     },
@@ -1958,9 +1960,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=UTF-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "f7c64e6e5a13c35032b925449661f831df752f0cbad0d4cb296c097bf46940cd",
-      "bytes": 195875,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "d6a170f901af097ea97aa7ac6020a18b7ed400a0cf3efae2e1ac0d1183caec74",
+      "bytes": 195869,
       "changed": true
     },
     {
@@ -1975,9 +1977,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "2b3c208c2ab56b056f331b5f9ca2a422d588da4ceb99533c2a1cb8bf0d60ea72",
-      "bytes": 843106,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "876ddfb4d8d2dbec6e4fe9694f439322054690fded4b5a156c6b6c2d13eff0b4",
+      "bytes": 842891,
       "changed": true
     },
     {
@@ -1992,8 +1994,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "36cc164581e09338253da2ddb11a19bbc0c2e347215b1d84d3cf8d45ed00a917",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "ae18867103b6dbcdf574a95c7c4cc827e52ac118cce06c69c5e0bef86c663eb4",
       "bytes": 217882,
       "changed": true
     },
@@ -2009,8 +2011,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "98bb50ea9e489e9292cba56ee4daa275917a978c7b52e974fbd0209fb67c60e7",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "126f8369cc3b7e4b5cb44a017884377007dbacb3bf892489046fccbe915fa8b1",
       "bytes": 741608,
       "changed": true
     },
@@ -2026,10 +2028,10 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "101b771ff884db2f674670296f9d287c081346af1a563b6f2b1780ac99978e51",
       "bytes": 110416,
-      "changed": true
+      "changed": false
     },
     {
       "title": "喜马拉雅 App Store 页面",
@@ -2040,12 +2042,12 @@
         "ximalaya"
       ],
       "finalUrl": "https://apps.apple.com/cn/app/%E5%96%9C%E9%A9%AC%E6%8B%89%E9%9B%85-%E5%90%AC%E4%B9%A6%E7%A4%BE%E5%8C%BA-%E7%94%B5%E5%8F%B0%E6%9C%89%E5%A3%B0%E5%B0%8F%E8%AF%B4%E7%9B%B8%E5%A3%B0%E8%AF%84%E4%B9%A6/id876336838",
-      "status": "http-error",
-      "httpStatus": 429,
+      "status": "ok",
+      "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "5fa9b70b51436f234264e6ea2ea15e055af59b5349f040f3c5ee12082ebe433a",
-      "bytes": 1146,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "13da6b796f37c02f3104d6a9883123e06651974c1afcabaaac906c1862e477f8",
+      "bytes": 983742,
       "changed": true
     },
     {
@@ -2060,7 +2062,7 @@
       "status": "http-error",
       "httpStatus": 404,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "fdfd268cc1e4383fcae3daa849a7ddb998fa125bda6c2d8751893c0f94880d7e",
       "bytes": 1029,
       "changed": false
@@ -2073,13 +2075,13 @@
       "apps": [
         "huajiao"
       ],
-      "finalUrl": "https://apps.apple.com/cn/app/id988396858",
-      "status": "http-error",
-      "httpStatus": 429,
+      "finalUrl": "https://apps.apple.com/cn/app/%E8%8A%B1%E6%A4%92%E7%9B%B4%E6%92%AD-%E7%9B%B4%E6%92%AD%E8%A7%86%E9%A2%91%E8%81%8A%E5%A4%A9%E8%AF%AD%E9%9F%B3%E4%BA%A4%E5%8F%8B%E8%BD%AF%E4%BB%B6/id988396858",
+      "status": "ok",
+      "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "5fa9b70b51436f234264e6ea2ea15e055af59b5349f040f3c5ee12082ebe433a",
-      "bytes": 1146,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "75092d094fa71544ca9ced982ccf732d7e40741666cc637d40d8c199ff3748f2",
+      "bytes": 645575,
       "changed": true
     },
     {
@@ -2094,9 +2096,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "066900567000c9255df020e75ab60c289a7c2371212d32cfc397edae817084db",
-      "bytes": 28227,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "b53d09ce118f5854f1c919d50211dfea7a789752a0ce73c80dcf8eff903817e8",
+      "bytes": 28128,
       "changed": true
     },
     {
@@ -2107,13 +2109,13 @@
       "apps": [
         "inke"
       ],
-      "finalUrl": "https://apps.apple.com/cn/app/id978985106",
-      "status": "http-error",
-      "httpStatus": 429,
+      "finalUrl": "https://apps.apple.com/cn/app/%E6%98%A0%E5%AE%A2%E7%9B%B4%E6%92%AD-%E9%AB%98%E9%A2%9C%E5%80%BC%E7%9B%B4%E6%92%AD%E5%B9%B3%E5%8F%B0/id978985106",
+      "status": "ok",
+      "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "5fa9b70b51436f234264e6ea2ea15e055af59b5349f040f3c5ee12082ebe433a",
-      "bytes": 1146,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "0192f4c04c259568201ef269872bb94881208db85b0ef435a528686d2cea11d2",
+      "bytes": 572021,
       "changed": true
     },
     {
@@ -2128,7 +2130,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "53c0c1dd996108b21e09018eb8aec3b371766c1357c85c6eac4eafc420f8fd77",
       "bytes": 79886,
       "changed": false
@@ -2142,12 +2144,12 @@
         "xigua"
       ],
       "finalUrl": "https://apps.apple.com/cn/app/%E8%A5%BF%E7%93%9C%E8%A7%86%E9%A2%91/id1134496215",
-      "status": "ok",
-      "httpStatus": 200,
+      "status": "http-error",
+      "httpStatus": 429,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "501d50d49846b50ede981f4fd05b757ad1e14354237bdf6a0141a54294ddf346",
-      "bytes": 810039,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "5fa9b70b51436f234264e6ea2ea15e055af59b5349f040f3c5ee12082ebe433a",
+      "bytes": 1146,
       "changed": true
     },
     {
@@ -2159,7 +2161,7 @@
         "xigua"
       ],
       "status": "fetch-error",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": null,
       "bytes": null,
       "changed": false,
@@ -2177,9 +2179,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "7bae22f0aae1c6162398a208ae5d6e0f4d7a2ed38319d6be7db6f966e9dae868",
-      "bytes": 699871,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "3bbb201894584f092db46a8fd5272d25ec383c34c35e15e73e347be31b033a81",
+      "bytes": 699865,
       "changed": true
     },
     {
@@ -2194,8 +2196,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "fca227ecabfca93d625e6ab41c9f4b1602dbd7d12570d2a2e6c4aa39f0f6ecbd",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "e4e02ffbe75e5544677a708ae1803a585b153e911d6da8b0a272d7e60178be21",
       "bytes": 550683,
       "changed": true
     },
@@ -2211,8 +2213,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "74d62d52a3f40a4b28847ecd83848e1669102f052654043a4d6d428090f4601f",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "673927ef454b828119ab56112adc115acf502492144e8579f1791d303f97cb01",
       "bytes": 695430,
       "changed": true
     },
@@ -2228,8 +2230,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "c34a667fcd9cbe4bf67aa305abd12c2898d2a1a2a7bdf9ca84a90cbb2a1e3291",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "dafb2a6d540b720d2e563c6765a2f674102b3fd55fcaef913b071fbdc22f43fb",
       "bytes": 833486,
       "changed": true
     },
@@ -2245,7 +2247,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "7ef7ab12a6b2bd153da97abe79fefe40bdcb68f553802001884d78c0434633c7",
       "bytes": 92257,
       "changed": false
@@ -2262,8 +2264,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "31429e6caa6fa9d02290f783467e227c07d3f7b1ca894cd5d234be6d4cebc85c",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "84fb9d10e7823ca290d1982e81a1c8a991ab9a28f9bf5ce0710c493f650333e9",
       "bytes": 656174,
       "changed": true
     },
@@ -2279,7 +2281,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "6e758a8db488a31dbc75709a9a5b333a30a051d5d8c499ff942c1bb2657dae1c",
       "bytes": 1302615,
       "changed": false
@@ -2296,9 +2298,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "c5178ffc39be6f503c407e7102b626d8769bdad3f25977e47e701af8e83d420f",
-      "bytes": 736799,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "cd5cfe3482b82b74e5ca43a580907c3d15a30ccf481d1bb5703dee2d0acc656d",
+      "bytes": 736801,
       "changed": true
     },
     {
@@ -2309,12 +2311,14 @@
       "apps": [
         "zhuanzhuan"
       ],
-      "status": "fetch-error",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "1429edd373d82876df403d8e409952880db2060d98e8d1b2755f257882650ac2",
-      "bytes": 71599,
-      "changed": false,
-      "error": "fetch failed"
+      "finalUrl": "https://www.ikanchai.com/article/20160613/83540.shtml",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "83bcfa25f02e2d1c8a1743be2e77579e9dd77d88a128599add78e9a2fd17dea9",
+      "bytes": 71734,
+      "changed": true
     },
     {
       "title": "抖音商城 App Store 页面",
@@ -2328,8 +2332,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "a360f40e5565a09730dba592539c1eb4492cb4f2fc3e1c56bf676df8daa549e0",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "8b93ff9e687980a6a894a121de723f87590ec46bf1956ad4bff687478321e7e3",
       "bytes": 827852,
       "changed": true
     },
@@ -2345,10 +2349,10 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "101b771ff884db2f674670296f9d287c081346af1a563b6f2b1780ac99978e51",
       "bytes": 110416,
-      "changed": true
+      "changed": false
     },
     {
       "title": "豆瓣 App Store 页面",
@@ -2362,9 +2366,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "38c0b00e1fe77254a354f8f42f26b9e27b7e189bfd0d70941b1594704e842d7a",
-      "bytes": 730889,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "65dd24ea0b910bc5db690b6a7caddd7c31d79016b2a450234cee8d7cb9aa7f66",
+      "bytes": 703992,
       "changed": true
     },
     {
@@ -2379,7 +2383,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "47a3fcb24095d38802a4d61ece56be1444018590b3d0d81a7aa077bddca86c6d",
       "bytes": 26074,
       "changed": false
@@ -2396,10 +2400,10 @@
       "status": "http-error",
       "httpStatus": 429,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "5fa9b70b51436f234264e6ea2ea15e055af59b5349f040f3c5ee12082ebe433a",
       "bytes": 1146,
-      "changed": true
+      "changed": false
     },
     {
       "title": "易观千帆社交应用监测及腾讯 2025 年业绩公告",
@@ -2413,7 +2417,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf;charset=UTF-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "1c7a2af843c1e0ed23619564b593064896069634c0d5ea0cbf934d53b186e522",
       "bytes": 2336342,
       "changed": false
@@ -2430,8 +2434,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "e2cd66e3af6bb66e12f4de0986325a8b01554cca838d1968cdddd354831767c7",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "b1564b3cb692638e7cae47aac765cb53489cc34d3db38e3d2748f9e55f99e0ef",
       "bytes": 693150,
       "changed": true
     },
@@ -2447,7 +2451,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=UTF-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "77aa62eb11d7dd3dbcb87380a0db6bebfadd60d48ae7f0e207d6d349209a8cb4",
       "bytes": 12016,
       "changed": false
@@ -2464,9 +2468,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "aeb4ecc6403dacf2defcab9f2e1c2ebbc6f4cae9c92407491c5a5d6d49944eae",
-      "bytes": 168070,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "a1105225fff42feba1a5ef155b027737b2af5466efc4c62e490a52db3eb28600",
+      "bytes": 166173,
       "changed": true
     },
     {
@@ -2481,8 +2485,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "9753038d589e5fe0de2e6bb3232a6117eb26664bad786d33aff06ece4019c71a",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "7f0b68bd3cc7c970926138654b2d37af660637fb033106ef3c8af87d6a6f6e72",
       "bytes": 921772,
       "changed": true
     },
@@ -2498,8 +2502,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "f80904c325c30fa1fbfccbe81074d9172d30ed4a6c4147e97ec16a43e6ffbc8f",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "434ae81af7ae356ca7a51e4a4fc089a49aa0af4433eba3a3420004dd989c9b61",
       "bytes": 719033,
       "changed": true
     },
@@ -2515,7 +2519,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "133062d09c16b8b7696b1de64e37c28bd0000107932578d862600804d5f18161",
       "bytes": 2559696,
       "changed": false
@@ -2532,9 +2536,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "3c6ac9405fb978a4bb47a91ed59b44f5fe8dff62b464081ae551bcbc4e823cd6",
-      "bytes": 779334,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "194a4a9b984e7a8b359fd583ee6a4121e5945f0f63f404d69be67b398331a373",
+      "bytes": 779330,
       "changed": true
     },
     {
@@ -2549,7 +2553,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "80f293fa687870fcb044227eebdfa581463be4194eee0cbf46a99ce761ec374a",
       "bytes": 5912019,
       "changed": false
@@ -2566,9 +2570,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "ea148e4a61ec73de1de670c5c66a7fb5d41afeee5748a3a68eb0eae86ab6b7e1",
-      "bytes": 1075085,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "5d2ea4eacc1deee9fcd40be35ffb2e1d2ecf63dc5f4ffdaed05f6cb498451c20",
+      "bytes": 1108076,
       "changed": true
     },
     {
@@ -2583,8 +2587,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "b44a2c0550b2da1216f5a99932cbdafcca47557fe0caff80b2503b7f91e33513",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "88dd08f94a2db9a3bb46370a2160b900d4078ddec580841e5fcf707667fbc382",
       "bytes": 25361,
       "changed": true
     },
@@ -2596,13 +2600,13 @@
       "apps": [
         "didi"
       ],
-      "finalUrl": "https://apps.apple.com/cn/app/%E6%BB%B4%E6%BB%B4-%E6%89%93%E8%BD%A6%E9%AA%91%E8%BD%A6%E9%A1%BA%E9%A3%8E%E8%BD%A6%E7%81%AB%E8%BD%A6%E7%A5%A8%E7%A7%9F%E8%BD%A6%E4%BB%A3%E9%A9%BE%E9%80%81%E8%B4%A7%E5%8A%A0%E6%B2%B9%E5%85%85%E7%94%B5/id554499054",
-      "status": "ok",
-      "httpStatus": 200,
+      "finalUrl": "https://apps.apple.com/cn/app/id554499054",
+      "status": "http-error",
+      "httpStatus": 429,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "ad0e9f8507ecc427a2fa7fa8ed451be7709480290ebc7a34a03be8c2fb10b692",
-      "bytes": 767099,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "5fa9b70b51436f234264e6ea2ea15e055af59b5349f040f3c5ee12082ebe433a",
+      "bytes": 1146,
       "changed": true
     },
     {
@@ -2617,7 +2621,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "19f5df327e6ef392ac92692fc255a582c2d567b0fb5886b2bbe794b9059b97c3",
       "bytes": 3630145,
       "changed": false
@@ -2634,9 +2638,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "ef8da4bcd27362d670b7f7e2aad58e10980f1225c8115d76c774f3cc503047fc",
-      "bytes": 981807,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "db1898533a3fc61ae62612e46360947c1c3a23eb682a65cc05dbd9036ca4b609",
+      "bytes": 981811,
       "changed": true
     },
     {
@@ -2651,7 +2655,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "9a892cd7f2599badb3aac8d377e4d363406fdb54c2b3846a40e8892536526116",
       "bytes": 5909774,
       "changed": false
@@ -2668,8 +2672,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "57fe01d72f43232dbcf235186d9f8dbf12fafe37b434dfc31cacfddef06e3b17",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "ceadcd2fdb19915e8e1294e1e0ceb2f283bc624e4ed1c80b1b18c117cd4a39ad",
       "bytes": 596319,
       "changed": true
     },
@@ -2685,7 +2689,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "0f639614b470a5109b3938b714ebec3ec68edcddba4efd15bb226dde8bb42e63",
       "bytes": 219988,
       "changed": false
@@ -2699,7 +2703,7 @@
         "luckin"
       ],
       "status": "fetch-error",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": null,
       "bytes": null,
       "changed": false,
@@ -2717,7 +2721,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/pdf",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "355bfbe3275f95d1b1e46bd089b6c332372ebf2430d5b2401285daa79821424d",
       "bytes": 6130293,
       "changed": false
@@ -2734,9 +2738,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "cd83710a612c11fcd1146b3337bf99ee0b2dfdda261cf70db11cb413d91d2df2",
-      "bytes": 709147,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "4a5205d1fafb7700102218364a5ec8b5d3096d235bbe966d8ec5c067632cc5bc",
+      "bytes": 709139,
       "changed": true
     },
     {
@@ -2751,7 +2755,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "3896b43cf27061f60d5abfccd8f38fd9ebec340aee5eb1f0d65ac403c2bc915f",
       "bytes": 76769,
       "changed": false
@@ -2768,7 +2772,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "fbc8b47f25c7f3b036210b628a811dbd7b46ad0928d0306bf5a6fc482e10997a",
       "bytes": 146333,
       "changed": false
@@ -2785,7 +2789,7 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "application/octet-stream",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
+      "checkedAt": "2026-12-16T08:33:15.686Z",
       "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "bytes": 0,
       "changed": false
@@ -2802,9 +2806,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "c35a4bb416fa567e18e69ba020ffcc043f9a141c664f5aa0110fa7c6b949fa29",
-      "bytes": 640760,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "1dc11001d49a31a3a51247ab10c4d625d8269720e80258dd6f81773aedd9eff0",
+      "bytes": 640762,
       "changed": true
     },
     {
@@ -2819,9 +2823,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "7e3d7b9324e4d3b0b76533779acaed45f055c9cd45ccf8da52b359da35c76473",
-      "bytes": 493972,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "3a21a1c0cd1a264e6357779ec92a2409c8115c0dfebc4b30bda902a9f182efad",
+      "bytes": 494018,
       "changed": true
     },
     {
@@ -2836,9 +2840,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-15T13:55:43.281Z",
-      "hash": "d4c36e76a791a8847bc456183a8c7bf00ecc2c62406f430f52e29094829ca82b",
-      "bytes": 79081,
+      "checkedAt": "2026-12-16T08:33:15.686Z",
+      "hash": "ced25250987767d6f953caeec7885b96715cf7c91d00fe35b7b56f7a7223c6aa",
+      "bytes": 79207,
       "changed": true
     }
   ]
