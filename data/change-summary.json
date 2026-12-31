@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "changedSources": [
     {
       "title": "微信视频号通知设置说明",
@@ -13,8 +13,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "19ef5e4200a79b245e78742d6c5d4b0302aa6b181541f560fb3007503e5341fb",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "55c46cb9719b5d7fc700320c01c76531a2f44daea678b1dcb3225a4a813323b2",
       "bytes": 129,
       "changed": true
     },
@@ -30,9 +30,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "b58b5182a98de07374f04c0845b21f336a4e5b8474d3335273b8618014f71ee9",
-      "bytes": 30508,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "478580a46d6d5e6ca1190774544bf4a71854a1fd688bfb359476616b2efce80d",
+      "bytes": 30486,
       "changed": true
     },
     {
@@ -47,9 +47,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "ba00eb3e3f59c063d14a3967d3b8f33fa0e021d4514555cd89dfe0006cc2a588",
-      "bytes": 144684,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "1e5a9c2b69ad4aba5a34e2da37446ac8832fdb02cd94d729ddca466db8bfe646",
+      "bytes": 146450,
       "changed": true
     },
     {
@@ -64,9 +64,26 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "a90860717b4d6a30e37aeb0e23a80a390772f9fac4b8833da9f79ad8e97ad5ff",
-      "bytes": 895067,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "ab0f9d150e6299b054d6ac2101f9d925a4ede7197c8efe5d41fbd8200f23b204",
+      "bytes": 894601,
+      "changed": true
+    },
+    {
+      "title": "巨量商业算数中心抖音画像及 QuestMobile 流量监测",
+      "url": "https://www.sdyanbao.com/detail/100034",
+      "note": "巨量商业算数中心报告援引 QuestMobile 披露抖音 2019 年 6 月人均单日使用 23 次；行业流量分析披露 2025 年单机单日使用时长 98.45 分钟；QuestMobile 披露 2025 年 10 月 MAU 9.48 亿。打开次数是历史指标。",
+      "type": "usage-data",
+      "apps": [
+        "douyin"
+      ],
+      "finalUrl": "https://www.sdyanbao.com/detail/100034",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "f5312cf8385de261dac673dd16a8a83f66d67e6d34d4a06f40581b1bab85e510",
+      "bytes": 24688,
       "changed": true
     },
     {
@@ -81,9 +98,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "9219a30baa5680804bfd13a0c5e747d829d19d4dd18de1646f1a99e2e89fad60",
-      "bytes": 197808,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "b6d6709d6639d406a4e7953901aa2da26a0762d82353e365ddb7a574dc663cd3",
+      "bytes": 197807,
       "changed": true
     },
     {
@@ -98,9 +115,43 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "98521b45156035e0653823b249779f49c92e2ca5549c0e921ede2d50bce83f7a",
-      "bytes": 35507,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "f2abc5e3d63ef56d965347c08e525431736b8908806c35d1b53bca07b18398f5",
+      "bytes": 35506,
+      "changed": true
+    },
+    {
+      "title": "QuestMobile 2026 APP 流量竞争新特征",
+      "url": "https://www.questmobile.cn/research/report/2043979270875897857/",
+      "type": "usage-data",
+      "note": "披露美团 App 2025 年 7 月 MAU 为 5.25 亿。",
+      "apps": [
+        "meituan"
+      ],
+      "finalUrl": "https://www.questmobile.cn/research/report/2043979270875897857/",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "48d33a18dcf6a7f54e338a4de51305ca13b39ea29d2baaf178195a6bdc2f8334",
+      "bytes": 103409,
+      "changed": true
+    },
+    {
+      "title": "QuestMobile 2025 中国移动互联网年度大报告",
+      "url": "https://www.questmobile.cn/research/report/2031215896219979777/",
+      "note": "年度报告披露美团 App 2025 年 12 月日均使用时长 14.3 分钟、使用次数 5.0 次；MAU 的独立来源列于下方研究来源。",
+      "type": "usage-data",
+      "apps": [
+        "meituan"
+      ],
+      "finalUrl": "https://www.questmobile.cn/research/report/2031215896219979777/",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "dc89814688328f104755e3a7aca4c73aed01126801cdb5fb9dcc799d96fc3c3f",
+      "bytes": 206166,
       "changed": true
     },
     {
@@ -115,9 +166,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "dff1d40f116aebce4902b0cd5f13fd2385bca2276d7b2a80012059b0f4134171",
-      "bytes": 812463,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "ab41219c9df3d49e1652056a0c3d8c27a9ac3cd90c994500a50214ef328ee59f",
+      "bytes": 813389,
       "changed": true
     },
     {
@@ -132,8 +183,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "5516f4e30d3789828958ec2e9ba7f42d2ad521628b512fc69ad4703bfb935ff6",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "9e7219921bca1bc08d50c4744d8b5e01cf9fb8403c5558d042816c959efe56e2",
       "bytes": 105569,
       "changed": true
     },
@@ -149,8 +200,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "89fa02a38c3bc1de4b4869fe3e7da5b1728e70c797a2dd6126b2952cfcd76864",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "baaa2fb25558f6d04e8eb0923cb5f675df338563b59e5538ace75d2f994a7cea",
       "bytes": 129,
       "changed": true
     },
@@ -166,9 +217,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "1497f31044c7fef253d70b41d416eb1a2d9d4bf86681271b5c7b5551477264f5",
-      "bytes": 461619,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "48fa70074eb7e0634e03c22cf785dfb02902c64aabe085660705e8b50d450488",
+      "bytes": 461662,
       "changed": true
     },
     {
@@ -183,8 +234,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=UTF-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "2e35532d03cb5ec3cc0f41b1c5483bcedd56d203a40fd0d497bc7f242127e6cd",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "3736ba9b46bebac862828d3e56230cb428bc3e44132fe0dc5eebcef3f855ca8b",
       "bytes": 31546,
       "changed": true
     },
@@ -205,9 +256,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "9c89e4c2e32de69a813d36d36d45b0b1efcfaa2dcd880400cd9772370cd2374f",
-      "bytes": 685037,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "c008f6e3dde22e7f37bae6e605914d33d9bbe61f69d79e77c8839791db2eef0b",
+      "bytes": 736779,
       "changed": true
     },
     {
@@ -222,8 +273,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=GBK",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "ec7cc6750307a8babd5ba4ee36944c61351140418ddb54915a9120205e19a54e",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "465a72ea0347bcebdb4dfb80ff7ec649fb6bbdcf1b2d18482a29f0dd954befbb",
       "bytes": 29063,
       "changed": true
     },
@@ -239,8 +290,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=GBK",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "dc3165be7a209fa4e548ac6c07a5bfea64121808dbb74ac697a4233fbd9f3e09",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "9eec42fe7804ef66e49130b7fb7e10461a101472bca203e2ba39924765d4c295",
       "bytes": 170538,
       "changed": true
     },
@@ -256,8 +307,8 @@
       "status": "http-error",
       "httpStatus": 403,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "6c798b0b24cae1dc6bf246312142a3bf9ee7ef891adc873efdbe0e417f046b2f",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "a5d8914f669b848acbe1b6f311fb49ea36352df531e4f690537c1cac512242b4",
       "bytes": 681,
       "changed": true
     },
@@ -273,9 +324,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "0e370694f352e99e6b72aa6f12ffa32061634254b5c9dde1f9f9c333db796464",
-      "bytes": 393681,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "7265fe91501e15f3dc572350c0edcf8f555eb218ef2f4010755cf0004ee27406",
+      "bytes": 393789,
       "changed": true
     },
     {
@@ -290,8 +341,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "0d308b6bee66ae8714716987f0cae82691c51d12bece6a2209d3e10f8cb02c42",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "620b00482b136cd85ca78de7cad61207dc9571e523c5c05982e6c0de3e2c831d",
       "bytes": 24484,
       "changed": true
     },
@@ -307,8 +358,8 @@
       "status": "http-error",
       "httpStatus": 567,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "b0509d887e4a92ed971c8f53c662056f83d08e96fda2c09a13e60461cdbf0f2f",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "ccc756458d8cbc4cb57d20a8267b84e36686c465dc5d4f5128cf49d2af4f0965",
       "bytes": 7351,
       "changed": true
     },
@@ -324,43 +375,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "d3d5044a8468cb073af37f62293651a343a6d1dd3d36b71a0ae40164086cd9f3",
-      "bytes": 1113433,
-      "changed": true
-    },
-    {
-      "title": "爱奇艺追剧帮助",
-      "url": "https://help.iqiyi.com/m/q4LchN1g/questionInfo/1959.html",
-      "type": "official",
-      "note": "确认加追、预约与在追功能。",
-      "apps": [
-        "iqiyi"
-      ],
-      "finalUrl": "https://help.iqiyi.com/m/q4LchN1g/questionInfo/1959.html",
-      "status": "ok",
-      "httpStatus": 200,
-      "contentType": "text/html;charset=UTF-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "4912513912a334ebffd74cf8b0f47315d4d9114da02c9df820531228d2fb34a2",
-      "bytes": 40133,
-      "changed": true
-    },
-    {
-      "title": "爱奇艺平台通知帮助",
-      "url": "https://intl-help.iq.com/m/iqiyi-app-help/questionInfo/5468.html",
-      "type": "official",
-      "note": "确认消息页面与平台通知。",
-      "apps": [
-        "iqiyi"
-      ],
-      "finalUrl": "https://intl-help.iq.com/m/iqiyi-app-help/questionInfo/5468.html",
-      "status": "ok",
-      "httpStatus": 200,
-      "contentType": "text/html;charset=UTF-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "ec1d4918324f8d0e2021f663a3b01bd9fe58c42abc952b94ecc0e1f1c742b539",
-      "bytes": 38173,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "7d21da9cc0a6aa1bf402bd941ff514a04a5004401ce076f7108e41d69e8a3806",
+      "bytes": 1114329,
       "changed": true
     },
     {
@@ -375,8 +392,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "e74531e9ec137a99f9cb18f55fe6b0aa9b48a34fe6461c5fcdd7dd73a48d64f9",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "0eb08f4e662174e12b4b6dee67bd4e0e5b48b7a016b06283aefa6831a28048bd",
       "bytes": 129,
       "changed": true
     },
@@ -392,9 +409,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "f04884db7b8820c049728e01b87ce9d124d22f177dfb51ab7b65e8bbba32dac7",
-      "bytes": 554949,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "cff0ee13455b853a93852db3dfea8cd718e9a81e2e8d561c8143e9711d82c0b2",
+      "bytes": 556756,
       "changed": true
     },
     {
@@ -409,8 +426,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "9ae3fe08fe1a08ab9d6fe412ab1d71713695129018e6d718ff92e810d423db4d",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "ef449b918e2a1fa251b51f10ce397276b76d30c3e95ab2c3749787027df0633d",
       "bytes": 129,
       "changed": true
     },
@@ -426,8 +443,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=GBK",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "356e6130db91b112d3d48b22493996b625de0706e41fa5e8ff7bab89cad46dd5",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "4e87ff597633062ebae1ae396e6fbf75bb521af345fd7584158b7bd7a7134b38",
       "bytes": 68667,
       "changed": true
     },
@@ -443,9 +460,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "6c9a75d425a1a08843da3dcb1882775c337fda5c063137a07435cfbdd4028398",
-      "bytes": 63327,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "5d0b49d2a7f61d5c59da79a146f05d8f4914efcf6edab1b64605d507d8eb27cb",
+      "bytes": 59062,
       "changed": true
     },
     {
@@ -460,9 +477,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "6467c9db55e2e93bdacaade068896c984600c1eef140dc49ed3ed9f41f44244d",
-      "bytes": 696076,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "6b61236b5eef6fc5e08f39d4c91e1a0ffea285b873bfa1b47afba3ae15e88540",
+      "bytes": 689290,
       "changed": true
     },
     {
@@ -477,8 +494,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "77935ba12cdda40c3519da4d4735696e369476cb1172c90bf2883b51c9897676",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "ac9db21b2a053e148f0ae1ebfbd215666b3e7a70d5eb079fc5174d5265a71a9c",
       "bytes": 129,
       "changed": true
     },
@@ -494,8 +511,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "a8fce76e4daf0812b33b73fca03ba6398b511c8c5cfd33e5c8b5148f4b50a71c",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "cf9afacd06a50235fa6f651684813013b0ca066ecf14af8ef4c057763baf3fb7",
       "bytes": 129,
       "changed": true
     },
@@ -511,9 +528,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "1f6d7264704c9ac3b832dec01e8116ffae0076242532e1f194b4168e61ddbdae",
-      "bytes": 172503,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "55d8c448a99b5839f9ed386bb48e0f7ec5ebe48247b47335c7a30d33a9aa2402",
+      "bytes": 167260,
       "changed": true
     },
     {
@@ -528,26 +545,44 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "c7f1213e4c393fba4bcd5ad825a0af102d5d33e1630285556bf25b965e59564a",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "6016e52c44651969b88cd5974a4f8a456e2770193fa6e9afaa3ed96adeacdab4",
       "bytes": 5440,
       "changed": true
     },
     {
-      "title": "豆包隐私政策",
-      "url": "https://www.doubao.com/legal/privacy",
-      "type": "official",
-      "note": "明确列出日程提醒和应用通知总结播报。",
+      "title": "华为耳机豆包通知播报说明",
+      "url": "https://consumer.huawei.com/cn/support/content/zh-cn16094391/",
+      "type": "official-partner",
+      "note": "确认豆包生成消息并播报通知栏消息的功能。",
       "apps": [
         "doubao"
       ],
-      "finalUrl": "https://www.doubao.com/legal/privacy",
+      "finalUrl": "https://consumer.huawei.com/cn/support/content/zh-cn16094391/",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "d8ff5a0ce1d4b7634d6977166288978bc5d9ae60b095fbc6419486ecd323c2b7",
+      "bytes": 162887,
+      "changed": true
+    },
+    {
+      "title": "QuestMobile AI 应用价值榜及半年报告",
+      "url": "https://www.questmobile.com.cn/research/report/2059118379722096641/",
+      "note": "2026 年 4 月月人均使用时长 144.6 分钟、月人均使用次数 75.7 次，均按 30 天换算为日均 4.8 分钟和 2.5 次；2026 年 6 月 MAU 为 3.82 亿，三项指标跨月。",
+      "type": "usage-data",
+      "apps": [
+        "doubao",
+        "deepseek"
+      ],
+      "finalUrl": "https://www.questmobile.com.cn/research/report/2059118379722096641/",
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "6dc95ae918cea94fd76fdf5776be0b85cbca3042ecc2893c03005b0f92b991a0",
-      "bytes": 81302,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "24fab819da735dcdf02f689cbebb6989b86a1b2f24b3afac55e617824dbc7873",
+      "bytes": 138633,
       "changed": true
     },
     {
@@ -562,9 +597,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "b2c393f7783a225d28d5f3b2fc914149ad46171524bb58af3e6786e2e0e64e70",
-      "bytes": 794086,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "c84f48037d259e479215cbf6430e1c9b505931643fa4f8e08f793b009028a6b6",
+      "bytes": 791783,
       "changed": true
     },
     {
@@ -579,9 +614,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "8248ddeee3d842bd89f10605c779051243630d010629287515a95c51d00921d4",
-      "bytes": 644794,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "89d5db82174b5459919dc457a79fc41f321aede5746124167e0ef1b2cb9c7b49",
+      "bytes": 649011,
       "changed": true
     },
     {
@@ -596,8 +631,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "462491053fdca64dd26f63ae3cdaa9ed410b05fe57ec37d103e0591231145a55",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "0a5fdb81637317fc12263a4deff4f6ea1576d6ed1a342e91bbfb0e32f663cab1",
       "bytes": 419077,
       "changed": true
     },
@@ -613,9 +648,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "4e01ae2081389735696e3e4d4be6c8c53f8275704d21505b8c354b409c0f6177",
-      "bytes": 736599,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "197276de9dad252c2a54755aa3f5beace58239abb6cae25e5da2574000dfe780",
+      "bytes": 733428,
       "changed": true
     },
     {
@@ -630,8 +665,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "1647c6caa0397bfdf3920b77bba7545b81e35986fedbdaae74a088fe1f01164c",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "7e2b37b1d631cfc63fa39e959598964f71879001688c60c662962e0795b17a6f",
       "bytes": 43147,
       "changed": true
     },
@@ -647,9 +682,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "153a58aada6796eeea41dcfa9c52a0a3aa13412f84aff6e61e494cf839cf437e",
-      "bytes": 899547,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "9e2a1764fc0d2bc5203092b5e724267c26861579a7fd5d374e9bfee2d3064eae",
+      "bytes": 893246,
       "changed": true
     },
     {
@@ -664,9 +699,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "d4166f302c019a5d6e6577ee95cfc2fae88fe81c2b21b02be758c4c8fb764763",
-      "bytes": 903650,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "8bb0bbc955d91c0d79078a8f74b83db961e428e775165ad0fed18319c3dccbc4",
+      "bytes": 905293,
       "changed": true
     },
     {
@@ -681,8 +716,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "518eeec6c13f57536be8867929d94c7b84569b495f5630b327d08abb376b0bd9",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "debd874297b329dd43ffc9fa22abf4ea54354f092e8fc2552e946b53614ad92e",
       "bytes": 25361,
       "changed": true
     },
@@ -694,13 +729,13 @@
       "apps": [
         "baidu"
       ],
-      "finalUrl": "https://apps.apple.com/cn/app/id382201985",
-      "status": "http-error",
-      "httpStatus": 429,
+      "finalUrl": "https://apps.apple.com/cn/app/%E7%99%BE%E5%BA%A6-ai%E6%99%BA%E8%83%BD%E6%90%9C%E7%B4%A2/id382201985",
+      "status": "ok",
+      "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "5fa9b70b51436f234264e6ea2ea15e055af59b5349f040f3c5ee12082ebe433a",
-      "bytes": 1146,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "939b65174617fb5da3c17669de2eb79c5d9e499b2f361dbf3c5460688447baa8",
+      "bytes": 975053,
       "changed": true
     },
     {
@@ -712,12 +747,12 @@
         "baidu-maps"
       ],
       "finalUrl": "https://apps.apple.com/cn/app/%E7%99%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE-%E6%83%B3%E5%87%BA%E9%97%A8-%E5%85%88%E9%97%AE%E7%99%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE/id452186370",
-      "status": "http-error",
-      "httpStatus": 429,
+      "status": "ok",
+      "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "5fa9b70b51436f234264e6ea2ea15e055af59b5349f040f3c5ee12082ebe433a",
-      "bytes": 1146,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "32967c97bd247787561d40237900ebf278acc461ba051ae8826024624feebfd3",
+      "bytes": 1050244,
       "changed": true
     },
     {
@@ -732,9 +767,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "b334eb58533ff34e7db5f25e86548c80cf12bc1908daed24fc9a30a669abd7e3",
-      "bytes": 747181,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "9ddb49cefe1dbbb280e80932ca0485c209a6a8ae5853ec56cdc845ec21421fce",
+      "bytes": 747200,
       "changed": true
     },
     {
@@ -749,9 +784,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "2a5d5364e973dd82ee79e26d11c0274aa061439c3f2b254af60453f8001602c4",
-      "bytes": 871352,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "929846313730aae2b02a059ebf883fbce9968660233ea87ca3e98115f8fef7d9",
+      "bytes": 870545,
       "changed": true
     },
     {
@@ -762,13 +797,13 @@
       "apps": [
         "qianwen"
       ],
-      "finalUrl": "https://apps.apple.com/cn/app/%E5%8D%83%E9%97%AE-%E9%98%BF%E9%87%8Cai%E5%8A%A9%E6%89%8B/id6466733523",
-      "status": "ok",
-      "httpStatus": 200,
+      "finalUrl": "https://apps.apple.com/cn/app/id6466733523",
+      "status": "http-error",
+      "httpStatus": 429,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "0df78b75f2dac7a46c1fbafb0b364df5653a17a2ca7a32a7ece41bb38cd5cfa7",
-      "bytes": 728605,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
+      "bytes": 1147,
       "changed": true
     },
     {
@@ -779,13 +814,13 @@
       "apps": [
         "deepseek"
       ],
-      "finalUrl": "https://apps.apple.com/cn/app/deepseek-ai-%E6%99%BA%E8%83%BD%E5%8A%A9%E6%89%8B/id6737597349",
-      "status": "ok",
-      "httpStatus": 200,
+      "finalUrl": "https://apps.apple.com/cn/app/id6737597349",
+      "status": "http-error",
+      "httpStatus": 429,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "50bd8c178f08283c3630dd187fea57b5760ce4c0ea3bb8b9363dd1314a19b55a",
-      "bytes": 645899,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
+      "bytes": 1147,
       "changed": true
     },
     {
@@ -796,13 +831,13 @@
       "apps": [
         "yuanbao"
       ],
-      "finalUrl": "https://apps.apple.com/cn/app/%E5%85%83%E5%AE%9D-%E8%85%BE%E8%AE%AF%E5%85%A8%E8%83%BDai%E5%8A%A9%E6%89%8B/id6480446430",
-      "status": "ok",
-      "httpStatus": 200,
+      "finalUrl": "https://apps.apple.com/cn/app/id6480446430",
+      "status": "http-error",
+      "httpStatus": 429,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "830746d214256b76d92ee1e1886533590e6afb52aff550c0b4b87b9ba2c7e8a0",
-      "bytes": 871263,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
+      "bytes": 1147,
       "changed": true
     },
     {
@@ -813,13 +848,30 @@
       "apps": [
         "starbucks"
       ],
-      "finalUrl": "https://apps.apple.com/cn/app/%E6%98%9F%E5%B7%B4%E5%85%8B%E4%B8%AD%E5%9B%BD/id499819758",
+      "finalUrl": "https://apps.apple.com/cn/app/id499819758",
+      "status": "http-error",
+      "httpStatus": 429,
+      "contentType": "text/html",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
+      "bytes": 1147,
+      "changed": true
+    },
+    {
+      "title": "界面新闻：易观星巴克 App 月度监测",
+      "url": "https://www.jiemian.com/article/1746239.html",
+      "note": "历史数据：2017 年 9 月活跃用户 151.43 万、月启动 523.10 万次、月使用 18.55 万小时；按活跃用户及 30 天换算为日均约 0.1 次、0.2 分钟。",
+      "type": "usage-data",
+      "apps": [
+        "starbucks"
+      ],
+      "finalUrl": "https://www.jiemian.com/article/1746239.html",
       "status": "ok",
       "httpStatus": 200,
-      "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "28a9e5472e245658d0ee1d517a8c851a688e0304a81260985299e98b6a7003e7",
-      "bytes": 629406,
+      "contentType": "text/html; charset=utf-8",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "8554c6a065b5223391b4aacddc51a7195bf07776a64e0e925d94e3bb3d584db6",
+      "bytes": 94206,
       "changed": true
     },
     {
@@ -830,13 +882,13 @@
       "apps": [
         "jianying"
       ],
-      "finalUrl": "https://apps.apple.com/cn/app/%E5%89%AA%E6%98%A0-%E6%8A%96%E9%9F%B3%E5%AE%98%E6%96%B9ai%E5%88%9B%E4%BD%9C%E7%A5%9E%E5%99%A8/id1458072671",
-      "status": "ok",
-      "httpStatus": 200,
+      "finalUrl": "https://apps.apple.com/cn/app/id1458072671",
+      "status": "http-error",
+      "httpStatus": 429,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "91076fe87dda0bd567293cc94df911572b80b5457fce89f034825095635dc0b9",
-      "bytes": 853861,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
+      "bytes": 1147,
       "changed": true
     },
     {
@@ -851,8 +903,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "0ace522221b66a1a899ec95a3884b97c28533571899822c95fcb7fbfabd4557c",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "2e039aadca624a7d598e8f3beae291a00a68390e4df1998aef2828ad50a3561a",
       "bytes": 8914,
       "changed": true
     },
@@ -864,13 +916,13 @@
       "apps": [
         "jimeng"
       ],
-      "finalUrl": "https://apps.apple.com/cn/app/%E5%8D%B3%E6%A2%A6ai-%E6%8A%96%E9%9F%B3%E6%97%97%E4%B8%8Bai%E5%9B%BE%E7%89%87%E5%92%8C%E8%A7%86%E9%A2%91%E5%B7%A5%E5%85%B7/id6503676563",
-      "status": "ok",
-      "httpStatus": 200,
+      "finalUrl": "https://apps.apple.com/cn/app/id6503676563",
+      "status": "http-error",
+      "httpStatus": 429,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "51d9b29d7461e07f80bec7c3c0a2b3bfb15115623e58d60f5b11645d7227c96d",
-      "bytes": 776388,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
+      "bytes": 1147,
       "changed": true
     },
     {
@@ -881,13 +933,13 @@
       "apps": [
         "baidu-netdisk"
       ],
-      "finalUrl": "https://apps.apple.com/cn/app/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98/id547166701",
-      "status": "ok",
-      "httpStatus": 200,
+      "finalUrl": "https://apps.apple.com/cn/app/id547166701",
+      "status": "http-error",
+      "httpStatus": 429,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "14299b20b9731e396432c93d0e50c7ca3c78026930bbe5cd8116ede5e8f6ed82",
-      "bytes": 1022852,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
+      "bytes": 1147,
       "changed": true
     },
     {
@@ -898,13 +950,30 @@
       "apps": [
         "tencent-meeting"
       ],
-      "finalUrl": "https://apps.apple.com/cn/app/%E8%85%BE%E8%AE%AF%E4%BC%9A%E8%AE%AE-%E5%A4%9A%E4%BA%BA%E5%AE%9E%E6%97%B6%E8%A7%86%E9%A2%91%E4%BC%9A%E8%AE%AE%E8%BD%AF%E4%BB%B6/id1484048379",
+      "finalUrl": "https://apps.apple.com/cn/app/id1484048379",
+      "status": "http-error",
+      "httpStatus": 429,
+      "contentType": "text/html",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
+      "bytes": 1147,
+      "changed": true
+    },
+    {
+      "title": "腾讯会议：会议前",
+      "url": "https://meeting.tencent.com/support/topic/1625/",
+      "type": "official",
+      "note": "确认会议邀请、开始前提醒和移动端消息通知。",
+      "apps": [
+        "tencent-meeting"
+      ],
+      "finalUrl": "https://meeting.tencent.com/support/topic/1625/",
       "status": "ok",
       "httpStatus": 200,
-      "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "7eb799b5ac5fc63bf90fadc71b580d2ba6423e6b679803bae3c558b68eae9787",
-      "bytes": 899840,
+      "contentType": "text/html; charset=utf-8",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "85dff55cc563852a2a05f6b1a44747d44aa004ce96eb9a278c78df8f0b0a051f",
+      "bytes": 175316,
       "changed": true
     },
     {
@@ -919,9 +988,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "80df6cdcdb1d00d24849cd179629877725d3cce2d7fd16233754def834aba940",
-      "bytes": 954368,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "b9b91064f740cfeb742a06843b501494aafe2bc4db7720d1578b5c04a2ab4c69",
+      "bytes": 954381,
       "changed": true
     },
     {
@@ -936,9 +1005,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "0dcdc92341a321750f4dda38ced0b5c92f1b7f5027449ed278bd16184f8371e0",
-      "bytes": 904963,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "cd5de88489c13f05c930da8ec76f109a644054e56ac635d56bda04a09070b4e8",
+      "bytes": 876960,
       "changed": true
     },
     {
@@ -953,9 +1022,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "c1a0126a581a24a4f8286fbcbeb0f750b0ac64e429d49aa53f6c42e9225b51fa",
-      "bytes": 1685552,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "5465ff0e53f600d3e3a1bc4f40484fbd859144523f044646d41db873041e1819",
+      "bytes": 1685152,
       "changed": true
     },
     {
@@ -970,9 +1039,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "b4c96c8bbc1c8e4bddef3898c00326ced498b43ec9828c193b87b3d04521e225",
-      "bytes": 881084,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "6856528c8430aaf1e4113aba4560b323304a1f61cba44f5eff3cf534da64a284",
+      "bytes": 881072,
       "changed": true
     },
     {
@@ -987,9 +1056,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=UTF-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "761f2edcb59662e4b2299e17606b0a952a663418aa0fbce2e91689439b087225",
-      "bytes": 195921,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "6d785b3b018dc9b0795d4ad894fb11720a82134a5cafb28a69b5c55b71ab3fe2",
+      "bytes": 195530,
       "changed": true
     },
     {
@@ -1004,9 +1073,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "597d864676f8764e00540a9bede10a2b999b696a50b6e7f10528dbd0b616bc7f",
-      "bytes": 842904,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "7d73389663660495ea9d78213d728904e120d92eff926b95b88b33b7ba350039",
+      "bytes": 842878,
       "changed": true
     },
     {
@@ -1021,8 +1090,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "2b5122b9473acb6b8f6c167dc3dc1bfb66b2cd437538a78c861f3b6d7df6980b",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "66e2433f2dfec10c744f4cfd1fa36fc2836cc6e55694a523a902b3aec35a9382",
       "bytes": 217882,
       "changed": true
     },
@@ -1038,9 +1107,26 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "63479528596ee474cc85c9ec4e482e2737b80bb3a1eaaea6e35401f487a5ebc6",
-      "bytes": 715393,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "912707ce3c53317c114b4afea3ca9ee0c4e7301fb1168148989dcfd055dada50",
+      "bytes": 719153,
+      "changed": true
+    },
+    {
+      "title": "QuestMobile 2025 全景生态半年报告及泛资讯报告",
+      "url": "https://www.questmobile.cn/research/report/1950089049332092929/",
+      "note": "QuestMobile 披露网易新闻 2025 年 5 月 MAU 5,782 万、月人均使用 18.7 小时，按 31 天换算约 36.2 分钟/日；TalkingData 2020 年 6 月披露月人均使用 122 次，按 30 天换算约 4.1 次/日。",
+      "type": "usage-data",
+      "apps": [
+        "netease-news"
+      ],
+      "finalUrl": "https://www.questmobile.cn/research/reports/",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "aad213ef23e0daec44d6027e0671f019e16ac7b433ef9506ef2d243638871134",
+      "bytes": 109181,
       "changed": true
     },
     {
@@ -1055,9 +1141,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "965422d13457157e1a1d04dd24e4d33a0fdf91f8c906ad5040e06ac467349511",
-      "bytes": 1041462,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "796f3d9b94e161a4a5c53730c89a4294841477ecd6906b5b8235dba9f39669ae",
+      "bytes": 1018983,
       "changed": true
     },
     {
@@ -1072,9 +1158,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "470550d7bf13c62af7b00621a4acbb0a3b116589d4315b27d42e2e138f5856f0",
-      "bytes": 649149,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "9441884dd3b80230e59533c2a5171814441e3271f0c8a005c7122d244913eb56",
+      "bytes": 645688,
       "changed": true
     },
     {
@@ -1089,9 +1175,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "0cb1c70809b4a46dee13df187108f23d6b8c5f648a28bba36a31e9348eccd6c0",
-      "bytes": 27973,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "bd8e35e566e8a5d713e54d4bb6a84647bf76b431040fecdc74a6da2608e73152",
+      "bytes": 28121,
       "changed": true
     },
     {
@@ -1106,8 +1192,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "86d9641191827c02d4e50cec9d43ff24edef9e85c6045a73757e2f3e2867abc7",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "aba4706e5a2f6079410bff48dbd6f838622b3f600aaa5aa21805009943993da6",
       "bytes": 572019,
       "changed": true
     },
@@ -1123,9 +1209,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "b4d9d8d4612b5aaea82c1ff32de5f139a10dd457ee2ef1abd92ead20002c15e2",
-      "bytes": 798092,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "f47a5bdd7b049c71834f5a0882559a86a4f1e6c05ff474cb0712d4075d349129",
+      "bytes": 804408,
       "changed": true
     },
     {
@@ -1140,9 +1226,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "f2f7454b1679c6c9ebf60476f4899798f73c9524b3dc94fc9d634f2910d88dba",
-      "bytes": 700496,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "27572d7ef57f2bce3448ac872c91256290b7329cb673dae0c126fb967f9b2613",
+      "bytes": 700488,
       "changed": true
     },
     {
@@ -1157,9 +1243,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "166d22071f791ed9f416f677eb9a32a98f977c050cf33c0650420ddb593595af",
-      "bytes": 548434,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "e460f887aee9209aca640719fedfe6c9198aa6c9825fa19b85d4144e9750af44",
+      "bytes": 550777,
       "changed": true
     },
     {
@@ -1174,9 +1260,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "3521b43d7d6d481c25e17bc233a30d7ae6621ec75408b860b215cecc93f06d6c",
-      "bytes": 692941,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "d3540b13b23034ba338305eb730a25b96d64b898e8a39d91c673a8f720f6af56",
+      "bytes": 695442,
       "changed": true
     },
     {
@@ -1191,8 +1277,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "344b001df84607ebdd2e92f3b6abd10df6857de216d0b1c37cdb7a60aee6f8f1",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "7faddbb424f76808c8bc210e22c41299e35f8c07741fff2a60a7d40942c0b081",
       "bytes": 790872,
       "changed": true
     },
@@ -1208,9 +1294,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "69cb944fb517e70b5f91fd7289d040825757c5ac624404f85c8f1e6a6af2dc3f",
-      "bytes": 654113,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "4ee27f65741608a37762f1df60e48050cd1715b7cdfd959965feb1f7aa8dc26b",
+      "bytes": 654820,
       "changed": true
     },
     {
@@ -1225,9 +1311,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "1e43459aa45b39ae07a55b5617a047896a11a6220e55a5adfd4955d9083f299c",
-      "bytes": 735374,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "c8151efaa909a8a17465fb37da8b453feca0cf417c645b41c540907a5bd9e496",
+      "bytes": 737527,
       "changed": true
     },
     {
@@ -1242,9 +1328,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "eded1af0e3df837b84c9784b4ec58d063cd5b5dd28b2aeff24f8144b4ccc0fbc",
-      "bytes": 71740,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "3bcc68fb9017cc39451f308d1486fdf7501e314cf9cb4670d50655b35566eb44",
+      "bytes": 71754,
       "changed": true
     },
     {
@@ -1259,9 +1345,26 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "bdba96f16c4b931c337013c0381282525271a050dad6faf6cf37fc02ca9f6299",
-      "bytes": 829300,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "ede781e0e7e27934ccc723e191443c2220fdaf723aebfe8642706f458a47ea67",
+      "bytes": 833805,
+      "changed": true
+    },
+    {
+      "title": "QuestMobile 2025 APP 流量竞争新观察",
+      "url": "https://www.questmobile.com.cn/research/report/1904427484746715138/",
+      "note": "报告图表披露抖音商城 App 2025 年 2 月 MAU 为 2,960.2 万；未披露日均时长和打开次数。",
+      "type": "usage-data",
+      "apps": [
+        "douyin-mall"
+      ],
+      "finalUrl": "https://www.questmobile.com.cn/research/reports/",
+      "status": "ok",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "aad213ef23e0daec44d6027e0671f019e16ac7b433ef9506ef2d243638871134",
+      "bytes": 109181,
       "changed": true
     },
     {
@@ -1276,9 +1379,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "26d619a354a09e219e046bd8cbd5deb6bb0dc58bb0d4e02c8a758bf0ca2a75f7",
-      "bytes": 719699,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "f98ae990ff68179a28861eb6272c5f859c2d340880a48b1a2da0a414ce2c33d4",
+      "bytes": 719965,
       "changed": true
     },
     {
@@ -1293,9 +1396,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "0b3230a431b9d996e5ce5f5f5f87ad43d8170577d77bbe99d3398ddee782b76d",
-      "bytes": 999650,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "722aab00f5fbbf94e82eca729a737e0c157026104e375daa8dda772fb5a75c8a",
+      "bytes": 994787,
       "changed": true
     },
     {
@@ -1310,9 +1413,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "ff8f0b89921298a8d6ace96af2be9cc1e43ad7e09cb1dd39d27630e2dd92de17",
-      "bytes": 695777,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "82105a7d4fce8065bbe62be96bad0c063980b0f4decb2c1f11eeb5e13a7b4991",
+      "bytes": 692525,
       "changed": true
     },
     {
@@ -1327,9 +1430,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html;charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "d1d6e6f76a030bfd856e72b6139cca9301865a6d16dd5338953ce5aa4e67f9f9",
-      "bytes": 165826,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "fc48958980ef4aa6ffbaf3ff6d249ecaed74ce55c0ca4a0db3af902ee40b9f28",
+      "bytes": 168103,
       "changed": true
     },
     {
@@ -1344,9 +1447,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "80e77e7086f56b1277b7c4c39e01e8019c38da3b4fbacd302ca380622b734160",
-      "bytes": 931268,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "d8a2875196550772fd9c7c776947cb84722199f49fd7089cde20f7a13b9d4086",
+      "bytes": 935734,
       "changed": true
     },
     {
@@ -1361,9 +1464,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "227c93048ff24c632ef19b721037579b7b5b1b82c9a4d186fa449642ff79b9c7",
-      "bytes": 720082,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "a39788bc07b2ac15b039a4a0c41b11b2e392a22cee8a12da4b6ab1dc133e6db3",
+      "bytes": 720088,
       "changed": true
     },
     {
@@ -1378,9 +1481,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "81aec207811708a55db8ff4c1a027cd9144a11a51355bff9ad09801a946b4f4a",
-      "bytes": 789505,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "decb3f34f5d9f64f46ad4817c97957e297b3ab5f1c1f3254c7214fe1efa1f518",
+      "bytes": 760786,
       "changed": true
     },
     {
@@ -1395,9 +1498,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "dc2e8c796f20bae00f23c7041f2de55847a64f068737533eb42b093c1d367003",
-      "bytes": 1044641,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "80c4b30303d98a94461c152a9155f99dd9f37beb5271d5518a4eee72ebda135e",
+      "bytes": 1018082,
       "changed": true
     },
     {
@@ -1412,8 +1515,8 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "933da01bd505b2df39877f0d7c8e99c54ff2069686a61e330afd995703d11643",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "f011deb86cbb5aff8bf3df32ff84cb586fabd2a1c9a88968f1463af268381a22",
       "bytes": 25361,
       "changed": true
     },
@@ -1425,13 +1528,13 @@
       "apps": [
         "didi"
       ],
-      "finalUrl": "https://apps.apple.com/cn/app/id554499054",
-      "status": "http-error",
-      "httpStatus": 429,
+      "finalUrl": "https://apps.apple.com/cn/app/%E6%BB%B4%E6%BB%B4-%E6%89%93%E8%BD%A6%E9%AA%91%E8%BD%A6%E9%A1%BA%E9%A3%8E%E8%BD%A6%E7%81%AB%E8%BD%A6%E7%A5%A8%E7%A7%9F%E8%BD%A6%E4%BB%A3%E9%A9%BE%E9%80%81%E8%B4%A7%E5%8A%A0%E6%B2%B9%E5%85%85%E7%94%B5/id554499054",
+      "status": "ok",
+      "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
-      "bytes": 1147,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "d4de409fe8f84b2b76798436d2dc5d92ab136ae1097c8210b7b4b3847d6af641",
+      "bytes": 793495,
       "changed": true
     },
     {
@@ -1442,13 +1545,13 @@
       "apps": [
         "netease-cloud-music"
       ],
-      "finalUrl": "https://apps.apple.com/cn/app/id590338362",
-      "status": "http-error",
-      "httpStatus": 429,
+      "finalUrl": "https://apps.apple.com/cn/app/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90-%E6%95%B0%E4%BA%BF%E9%9F%B3%E4%B9%90%E7%95%85%E5%90%AC/id590338362",
+      "status": "ok",
+      "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
-      "bytes": 1147,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "aebe111dbfc6e0f962fc6d1997f38720b4d0e85e23743f9634d1d0d7997a7b08",
+      "bytes": 1002464,
       "changed": true
     },
     {
@@ -1459,13 +1562,13 @@
       "apps": [
         "luckin"
       ],
-      "finalUrl": "https://apps.apple.com/cn/app/id1296749505",
-      "status": "http-error",
-      "httpStatus": 429,
+      "finalUrl": "https://apps.apple.com/cn/app/%E7%91%9E%E5%B9%B8%E5%92%96%E5%95%A1/id1296749505",
+      "status": "ok",
+      "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
-      "bytes": 1147,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "a45be55faf34a363d852121976d1b08dde76fb02c58a4e015425409695b7eae6",
+      "bytes": 596112,
       "changed": true
     },
     {
@@ -1476,13 +1579,13 @@
       "apps": [
         "hema"
       ],
-      "finalUrl": "https://apps.apple.com/cn/app/id1063183999",
-      "status": "http-error",
-      "httpStatus": 429,
+      "finalUrl": "https://apps.apple.com/cn/app/%E7%9B%92%E9%A9%AC-%E9%B2%9C%E7%BE%8E%E7%94%9F%E6%B4%BB/id1063183999",
+      "status": "ok",
+      "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
-      "bytes": 1147,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "eb03148bf334f32b18b4f7f45f380f236c726c0965ff1f7c85cc1845f1d67a6c",
+      "bytes": 727460,
       "changed": true
     },
     {
@@ -1493,13 +1596,13 @@
       "apps": [
         "kimi"
       ],
-      "finalUrl": "https://apps.apple.com/cn/app/id6474233312",
-      "status": "http-error",
-      "httpStatus": 429,
+      "finalUrl": "https://apps.apple.com/cn/app/kimi/id6474233312",
+      "status": "ok",
+      "httpStatus": 200,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
-      "bytes": 1147,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "71cbad1d29b1af0710b9dac60c1a26a9ab62f675635159e20f18c0d74a45042f",
+      "bytes": 638028,
       "changed": true
     },
     {
@@ -1514,9 +1617,9 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "68d9d3f27355a8b7129835b1ba0ea2b624aef1793b0e54c582ba6e3449647241",
-      "bytes": 486441,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "9f9c9c44359bc0897ddc27046d3371eaa8c1a080f7db14a3194beb5cb30a6ed6",
+      "bytes": 490687,
       "changed": true
     },
     {
@@ -1531,28 +1634,13 @@
       "status": "ok",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "cd3d998c910fd30c79e3f788b09083219aae4e830140f0c8dd60c4367869658b",
-      "bytes": 80134,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "a78ec40ee71bdac69c0faf853c18a426b09805c9b1e6931e77e0b7a5602731d0",
+      "bytes": 80138,
       "changed": true
     }
   ],
   "failedSources": [
-    {
-      "title": "巨量商业算数中心抖音画像及 QuestMobile 流量监测",
-      "url": "https://www.sdyanbao.com/detail/100034",
-      "note": "巨量商业算数中心报告援引 QuestMobile 披露抖音 2019 年 6 月人均单日使用 23 次；行业流量分析披露 2025 年单机单日使用时长 98.45 分钟；QuestMobile 披露 2025 年 10 月 MAU 9.48 亿。打开次数是历史指标。",
-      "type": "usage-data",
-      "apps": [
-        "douyin"
-      ],
-      "status": "fetch-error",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "74ef799e86eaadaab1b3d8e3126056b2d43e31b245a53329ee7db012aef474fa",
-      "bytes": 24985,
-      "changed": false,
-      "error": "fetch failed"
-    },
     {
       "title": "MoonFox 即时零售报告及 QuestMobile 流量报告",
       "url": "https://www.globenewswire.com/news-release/2025/06/03/3092506/0/en/MoonFox-Data-Releases-New-Report-Instant-Retail-Becomes-the-Next-Battleground-as-JD-com-and-Meituan-Intensify-Food-Delivery-Competition-in-China.html",
@@ -1565,8 +1653,8 @@
       "status": "http-error",
       "httpStatus": 403,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "6c798b0b24cae1dc6bf246312142a3bf9ee7ef891adc873efdbe0e417f046b2f",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "a5d8914f669b848acbe1b6f311fb49ea36352df531e4f690537c1cac512242b4",
       "bytes": 681,
       "changed": true
     },
@@ -1580,7 +1668,7 @@
         "toutiao"
       ],
       "status": "fetch-error",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
       "hash": "d8742316d79324d9fedc98f06878f969cbdd2c8cb4a14f5089faba56e255883f",
       "bytes": 2400839,
       "changed": false,
@@ -1598,8 +1686,8 @@
       "status": "http-error",
       "httpStatus": 567,
       "contentType": "text/html; charset=UTF-8",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "b0509d887e4a92ed971c8f53c662056f83d08e96fda2c09a13e60461cdbf0f2f",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "ccc756458d8cbc4cb57d20a8267b84e36686c465dc5d4f5128cf49d2af4f0965",
       "bytes": 7351,
       "changed": true
     },
@@ -1612,7 +1700,7 @@
         "xiaoyuzhou"
       ],
       "status": "fetch-error",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
       "hash": "461c5d94254312b006375416b34c992e71f4a3486b9ff5fa4ef9857ff0701873",
       "bytes": 2495938,
       "changed": false,
@@ -1627,7 +1715,7 @@
         "pinduoduo"
       ],
       "status": "fetch-error",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
       "hash": "c16eb66a05f2d7543c0ce9f8394f4abf9094f07bfda7e21a462ad2e9c7a7306c",
       "bytes": 3938316,
       "changed": false,
@@ -1642,28 +1730,11 @@
         "dingtalk"
       ],
       "status": "fetch-error",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
       "hash": "aa8badc26bfac93725859a1d1f83858d05418547248e84336300049befdbf630",
       "bytes": 19905,
       "changed": false,
       "error": "fetch failed"
-    },
-    {
-      "title": "百度 App Store 页面",
-      "url": "https://apps.apple.com/cn/app/id382201985",
-      "type": "app-store",
-      "note": "官方应用商店的功能说明、版本记录与开发者信息。",
-      "apps": [
-        "baidu"
-      ],
-      "finalUrl": "https://apps.apple.com/cn/app/id382201985",
-      "status": "http-error",
-      "httpStatus": 429,
-      "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "5fa9b70b51436f234264e6ea2ea15e055af59b5349f040f3c5ee12082ebe433a",
-      "bytes": 1146,
-      "changed": true
     },
     {
       "title": "百度财报、QuestMobile监测及百度营销资料",
@@ -1674,27 +1745,61 @@
         "baidu"
       ],
       "status": "fetch-error",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
       "hash": null,
       "bytes": null,
       "changed": false,
       "error": "fetch failed"
     },
     {
-      "title": "百度地图 App Store 页面",
-      "url": "https://apps.apple.com/cn/app/id452186370",
+      "title": "千问 App Store 页面",
+      "url": "https://apps.apple.com/cn/app/id6466733523",
       "type": "app-store",
       "note": "官方应用商店的功能说明、版本记录与开发者信息。",
       "apps": [
-        "baidu-maps"
+        "qianwen"
       ],
-      "finalUrl": "https://apps.apple.com/cn/app/%E7%99%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE-%E6%83%B3%E5%87%BA%E9%97%A8-%E5%85%88%E9%97%AE%E7%99%BE%E5%BA%A6%E5%9C%B0%E5%9B%BE/id452186370",
+      "finalUrl": "https://apps.apple.com/cn/app/id6466733523",
       "status": "http-error",
       "httpStatus": 429,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "5fa9b70b51436f234264e6ea2ea15e055af59b5349f040f3c5ee12082ebe433a",
-      "bytes": 1146,
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
+      "bytes": 1147,
+      "changed": true
+    },
+    {
+      "title": "DeepSeek App Store 页面",
+      "url": "https://apps.apple.com/cn/app/id6737597349",
+      "type": "app-store",
+      "note": "官方应用商店的功能说明、版本记录与开发者信息。",
+      "apps": [
+        "deepseek"
+      ],
+      "finalUrl": "https://apps.apple.com/cn/app/id6737597349",
+      "status": "http-error",
+      "httpStatus": 429,
+      "contentType": "text/html",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
+      "bytes": 1147,
+      "changed": true
+    },
+    {
+      "title": "元宝 App Store 页面",
+      "url": "https://apps.apple.com/cn/app/id6480446430",
+      "type": "app-store",
+      "note": "官方应用商店的功能说明、版本记录与开发者信息。",
+      "apps": [
+        "yuanbao"
+      ],
+      "finalUrl": "https://apps.apple.com/cn/app/id6480446430",
+      "status": "http-error",
+      "httpStatus": 429,
+      "contentType": "text/html",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
+      "bytes": 1147,
       "changed": true
     },
     {
@@ -1706,7 +1811,7 @@
         "yuanbao"
       ],
       "status": "fetch-error",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
       "hash": "68b057f889194288cca8c88f624d1540b1124b6f95387bd800502b2469c6baeb",
       "bytes": 6366673,
       "changed": false,
@@ -1722,11 +1827,96 @@
         "kimi"
       ],
       "status": "fetch-error",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
       "hash": "421f16d6bc0dc6eaf6e1a4ad340fb8cf1be52342ff9b61364d0238f4a741fece",
       "bytes": 1530011,
       "changed": false,
       "error": "fetch failed"
+    },
+    {
+      "title": "星巴克中国 App Store 页面",
+      "url": "https://apps.apple.com/cn/app/id499819758",
+      "type": "app-store",
+      "note": "官方应用商店的功能说明、版本记录与开发者信息。",
+      "apps": [
+        "starbucks"
+      ],
+      "finalUrl": "https://apps.apple.com/cn/app/id499819758",
+      "status": "http-error",
+      "httpStatus": 429,
+      "contentType": "text/html",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
+      "bytes": 1147,
+      "changed": true
+    },
+    {
+      "title": "剪映 App Store 页面",
+      "url": "https://apps.apple.com/cn/app/id1458072671",
+      "type": "app-store",
+      "note": "官方应用商店的功能说明、版本记录与开发者信息。",
+      "apps": [
+        "jianying"
+      ],
+      "finalUrl": "https://apps.apple.com/cn/app/id1458072671",
+      "status": "http-error",
+      "httpStatus": 429,
+      "contentType": "text/html",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
+      "bytes": 1147,
+      "changed": true
+    },
+    {
+      "title": "即梦AI App Store 页面",
+      "url": "https://apps.apple.com/cn/app/id6503676563",
+      "type": "app-store",
+      "note": "官方应用商店的功能说明、版本记录与开发者信息。",
+      "apps": [
+        "jimeng"
+      ],
+      "finalUrl": "https://apps.apple.com/cn/app/id6503676563",
+      "status": "http-error",
+      "httpStatus": 429,
+      "contentType": "text/html",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
+      "bytes": 1147,
+      "changed": true
+    },
+    {
+      "title": "百度网盘 App Store 页面",
+      "url": "https://apps.apple.com/cn/app/id547166701",
+      "type": "app-store",
+      "note": "官方应用商店的功能说明、版本记录与开发者信息。",
+      "apps": [
+        "baidu-netdisk"
+      ],
+      "finalUrl": "https://apps.apple.com/cn/app/id547166701",
+      "status": "http-error",
+      "httpStatus": 429,
+      "contentType": "text/html",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
+      "bytes": 1147,
+      "changed": true
+    },
+    {
+      "title": "腾讯会议 App Store 页面",
+      "url": "https://apps.apple.com/cn/app/id1484048379",
+      "type": "app-store",
+      "note": "官方应用商店的功能说明、版本记录与开发者信息。",
+      "apps": [
+        "tencent-meeting"
+      ],
+      "finalUrl": "https://apps.apple.com/cn/app/id1484048379",
+      "status": "http-error",
+      "httpStatus": 429,
+      "contentType": "text/html",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
+      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
+      "bytes": 1147,
+      "changed": true
     },
     {
       "title": "交银国际互联网行业报告（引述 QuestMobile）",
@@ -1737,7 +1927,7 @@
         "tencent-meeting"
       ],
       "status": "fetch-error",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
       "hash": "5fcecbb5c66a5ed47c61b264cb4734ffebc062772bf58d3f9717ddca3f37e545",
       "bytes": 819604,
       "changed": false,
@@ -1755,7 +1945,7 @@
       "status": "http-error",
       "httpStatus": 404,
       "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
       "hash": "fdfd268cc1e4383fcae3daa849a7ddb998fa125bda6c2d8751893c0f94880d7e",
       "bytes": 1029,
       "changed": false
@@ -1769,62 +1959,11 @@
         "xigua"
       ],
       "status": "fetch-error",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
       "hash": null,
       "bytes": null,
       "changed": false,
       "error": "timeout"
-    },
-    {
-      "title": "滴滴 App Store 页面",
-      "url": "https://apps.apple.com/cn/app/id554499054",
-      "type": "app-store",
-      "note": "官方应用商店页面确认网约车、骑行、顺风车、火车票、租车、代驾、送货、会员等服务范围。",
-      "apps": [
-        "didi"
-      ],
-      "finalUrl": "https://apps.apple.com/cn/app/id554499054",
-      "status": "http-error",
-      "httpStatus": 429,
-      "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
-      "bytes": 1147,
-      "changed": true
-    },
-    {
-      "title": "网易云音乐 App Store 页面",
-      "url": "https://apps.apple.com/cn/app/id590338362",
-      "type": "app-store",
-      "note": "官方应用商店页面确认音乐、播客、评论、动态、一起听、歌房、会员和账户服务范围。",
-      "apps": [
-        "netease-cloud-music"
-      ],
-      "finalUrl": "https://apps.apple.com/cn/app/id590338362",
-      "status": "http-error",
-      "httpStatus": 429,
-      "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
-      "bytes": 1147,
-      "changed": true
-    },
-    {
-      "title": "瑞幸咖啡 App Store 页面",
-      "url": "https://apps.apple.com/cn/app/id1296749505",
-      "type": "app-store",
-      "note": "官方应用商店页面确认在线点单、自提外送、优惠券、会员、积分与自由卡等功能。",
-      "apps": [
-        "luckin"
-      ],
-      "finalUrl": "https://apps.apple.com/cn/app/id1296749505",
-      "status": "http-error",
-      "httpStatus": 429,
-      "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
-      "bytes": 1147,
-      "changed": true
     },
     {
       "title": "瑞幸数字化服务研究",
@@ -1835,45 +1974,11 @@
         "luckin"
       ],
       "status": "fetch-error",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
+      "checkedAt": "2026-12-31T23:36:25.180Z",
       "hash": null,
       "bytes": null,
       "changed": false,
       "error": "fetch failed"
-    },
-    {
-      "title": "盒马 App Store 页面",
-      "url": "https://apps.apple.com/cn/app/id1063183999",
-      "type": "app-store",
-      "note": "官方应用商店页面确认生鲜商超、即时配送、会员和订单服务范围。",
-      "apps": [
-        "hema"
-      ],
-      "finalUrl": "https://apps.apple.com/cn/app/id1063183999",
-      "status": "http-error",
-      "httpStatus": 429,
-      "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
-      "bytes": 1147,
-      "changed": true
-    },
-    {
-      "title": "Kimi App Store 页面",
-      "url": "https://apps.apple.com/cn/app/id6474233312",
-      "type": "app-store",
-      "note": "官方应用商店页面确认搜索、文件处理、PPT、Agent、插件及会员等功能范围。",
-      "apps": [
-        "kimi"
-      ],
-      "finalUrl": "https://apps.apple.com/cn/app/id6474233312",
-      "status": "http-error",
-      "httpStatus": 429,
-      "contentType": "text/html",
-      "checkedAt": "2026-12-30T23:37:57.650Z",
-      "hash": "98c2669c877fa41b2ccd35535dbb29f61cf1a6decbfa2d1c2c25f0db6c39545c",
-      "bytes": 1147,
-      "changed": true
     }
   ]
 }
